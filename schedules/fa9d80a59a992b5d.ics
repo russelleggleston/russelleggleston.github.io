@@ -18,7 +18,7 @@ SUMMARY:SET/STR1 - Setup & Strike Technician - OCT19 - Pomeroy GP BEO GPRT
  A Custom Quote
 DTSTART;TZID=America/Dawson_Creek:20261019T110000
 DTEND;TZID=America/Dawson_Creek:20261019T150000
-DTSTAMP:20261130T212307Z
+DTSTAMP:20261201T155947Z
 UID:planning-slot-6562@soundintown.com
 DESCRIPTION:Role: SET/STR1 - Setup & Strike Technician\nEvent: OCT19 - Pom
  eroy GP BEO GPRTA Custom Quote\nAllocated: 4.0h\nNote: Help Russ strike/lo
@@ -31,7 +31,7 @@ BEGIN:VEVENT
 SUMMARY:BEO1 - BEO Tech (Check-in) - OCT19-25 GP BEOs 2026
 DTSTART;TZID=America/Dawson_Creek:20261024T070000
 DTEND;TZID=America/Dawson_Creek:20261024T080000
-DTSTAMP:20261130T212307Z
+DTSTAMP:20261201T155947Z
 UID:planning-slot-6604@soundintown.com
 DESCRIPTION:Role: BEO1 - BEO Tech (Check-in)\nEvent: OCT19-25 GP BEOs 2026
  \nAllocated: 1.0h\nNote: Check in at 7:45 AM please. Salon AB. Thank you!
