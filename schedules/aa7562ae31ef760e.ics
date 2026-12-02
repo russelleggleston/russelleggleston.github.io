@@ -18,7 +18,7 @@ SUMMARY:AV1 - AV Tech (Senior Level) - OCT19 - Pomeroy GP BEO GPRTA Custom
   Quote
 DTSTART;TZID=America/Dawson_Creek:20261018T160000
 DTEND;TZID=America/Dawson_Creek:20261018T210000
-DTSTAMP:20261201T155948Z
+DTSTAMP:20261202T135006Z
 UID:planning-slot-6556@soundintown.com
 DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: OCT19 - Pomeroy GP 
  BEO GPRTA Custom Quote\nNote: Meet Russell in Grande Ballroom at Pomeroy t
@@ -31,7 +31,7 @@ SUMMARY:BEO1 - BEO Tech (Check-in) - NOV07 GP BEO County of GP Fire Servic
  es Nov 6-8th\, 26 Salon AB 1053581
 DTSTART;TZID=America/Dawson_Creek:20261107T053000
 DTEND;TZID=America/Dawson_Creek:20261107T083000
-DTSTAMP:20261201T155948Z
+DTSTAMP:20261202T135006Z
 UID:planning-slot-6699@soundintown.com
 DESCRIPTION:Role: BEO1 - BEO Tech (Check-in)\nEvent: NOV07 GP BEO County o
  f GP Fire Services Nov 6-8th\, 26 Salon AB 1053581\nAllocated: 1.5h\nNote:
@@ -46,7 +46,7 @@ SUMMARY:BEO1 - BEO Tech (Check-in) - NOV08 GP BEO County of GP Fire Servic
  es Nov 6-8th\, 26 Salon AB 1053581
 DTSTART;TZID=America/Dawson_Creek:20261108T053000
 DTEND;TZID=America/Dawson_Creek:20261108T083000
-DTSTAMP:20261201T155948Z
+DTSTAMP:20261202T135006Z
 UID:planning-slot-6709@soundintown.com
 DESCRIPTION:Role: BEO1 - BEO Tech (Check-in)\nEvent: NOV08 GP BEO County o
  f GP Fire Services Nov 6-8th\, 26 Salon AB 1053581\nNote: [BEO on_site] NO
@@ -57,22 +57,26 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
  GP Pomeroy Hotel\, Salon AB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SET/STR3 - Setup & Strike Stage Hand
+SUMMARY:SET/STR3 - Setup & Strike Stage Hand - DEC04 FSJ BEO Northern Guid
+ es Outfitters Banquet/#14408-1
 DTSTART;TZID=America/Dawson_Creek:20261204T120000
 DTEND;TZID=America/Dawson_Creek:20261204T220000
-DTSTAMP:20261201T155948Z
+DTSTAMP:20261202T135006Z
 UID:planning-slot-7136@soundintown.com
-DESCRIPTION:Role: SET/STR3 - Setup & Strike Stage Hand\nNote: Floater / Ge
- neral Event Support – assisting across multiple events throughout the da
- y/evening with setup\, equipment handling and general A/V support as neede
- d. Take a couple of breaks in between. \n\nSound in Town - Matt Currie
+DESCRIPTION:Role: SET/STR3 - Setup & Strike Stage Hand\nEvent: DEC04 FSJ B
+ EO Northern Guides Outfitters Banquet/#14408-1\nNote: Floater / General Ev
+ ent Support – assisting across multiple events throughout the day/evenin
+ g with setup\, equipment handling and general A/V support as needed. Take 
+ a couple of breaks in between. \n\nSound in Town - Matt Currie
+LOCATION:Pomeroy Hotel Fort St. John - Pomeroy Hotel Fort St. John\, Ralph
+  Room
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SET/STR1 - Setup & Strike Technician - DEC04 FSJ BEO Northern Guid
  es Outfitters Banquet/#14408-1
 DTSTART;TZID=America/Dawson_Creek:20261205T080000
 DTEND;TZID=America/Dawson_Creek:20261205T120000
-DTSTAMP:20261201T155948Z
+DTSTAMP:20261202T135006Z
 UID:planning-slot-7131@soundintown.com
 DESCRIPTION:Role: SET/STR1 - Setup & Strike Technician\nEvent: DEC04 FSJ B
  EO Northern Guides Outfitters Banquet/#14408-1\nNote: Strike Northern Guid
@@ -85,7 +89,7 @@ BEGIN:VEVENT
 SUMMARY:SET/STR3 - Setup & Strike Stage Hand
 DTSTART;TZID=America/Dawson_Creek:20261205T130000
 DTEND;TZID=America/Dawson_Creek:20261205T180000
-DTSTAMP:20261201T155948Z
+DTSTAMP:20261202T135006Z
 UID:planning-slot-7137@soundintown.com
 DESCRIPTION:Role: SET/STR3 - Setup & Strike Stage Hand\nAllocated: 5.0h\nN
  ote: Floater / General Event Support – assisting across multiple events 
