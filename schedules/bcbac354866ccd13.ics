@@ -18,7 +18,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV02 GP BEO SGS Sulphur experts- D
  ehydration and EG Grande Ballroom 1 475314
 DTSTART;TZID=America/Dawson_Creek:20261101T160000
 DTEND;TZID=America/Dawson_Creek:20261102T043000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6674@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV02 GP BEO SGS Su
  lphur experts- Dehydration and EG Grande Ballroom 1 475314\nAllocated: 12.
@@ -32,7 +32,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV02 GP BEO SGS Sulphur experts- D
  ehydration and EG Grande Ballroom 1 475314
 DTSTART;TZID=America/Dawson_Creek:20261102T153000
 DTEND;TZID=America/Dawson_Creek:20261102T161500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6676@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV02 GP BEO SGS Su
  lphur experts- Dehydration and EG Grande Ballroom 1 475314\nAllocated: 0.8
@@ -46,7 +46,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV03 GP BEO SGS Sulphur experts- D
  ehydration and EG Grande Ballroom 1 475314
 DTSTART;TZID=America/Dawson_Creek:20261103T153000
 DTEND;TZID=America/Dawson_Creek:20261103T161500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6683@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV03 GP BEO SGS Su
  lphur experts- Dehydration and EG Grande Ballroom 1 475314\nAllocated: 0.8
@@ -60,7 +60,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV04 GP BEO County of GP 4th & 5th
  \, 2026 Salon C 1081741
 DTSTART;TZID=America/Dawson_Creek:20261103T160000
 DTEND;TZID=America/Dawson_Creek:20261104T050000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6671@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV04 GP BEO County
   of GP 4th & 5th\, 2026 Salon C 1081741\nAllocated: 13.0h\nNote: [BEO setu
@@ -74,7 +74,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV04 GP BEO SGS Sulphur experts- D
  ehydration and EG Grande Ballroom 1 475314
 DTSTART;TZID=America/Dawson_Creek:20261104T153000
 DTEND;TZID=America/Dawson_Creek:20261104T161500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6681@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV04 GP BEO SGS Su
  lphur experts- Dehydration and EG Grande Ballroom 1 475314\nAllocated: 0.8
@@ -88,7 +88,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV04 GP BEO County of GP 4th & 5th
  \, 2026 Salon C 1081741
 DTSTART;TZID=America/Dawson_Creek:20261104T160000
 DTEND;TZID=America/Dawson_Creek:20261104T164500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6673@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV04 GP BEO County
   of GP 4th & 5th\, 2026 Salon C 1081741\nAllocated: 0.8h\nNote: [BEO strik
@@ -98,25 +98,11 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
  GP Pomeroy Hotel\, Salon C
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV06 GP BEO WUI Symposium - County
-  of Grande Prairie Grande Ballroom 1053581
-DTSTART;TZID=America/Dawson_Creek:20261105T160000
-DTEND;TZID=America/Dawson_Creek:20261106T033000
-DTSTAMP:20261205T171023Z
-UID:planning-slot-6686@soundintown.com
-DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV06 GP BEO WUI Sy
- mposium - County of Grande Prairie Grande Ballroom 1053581\nAllocated: 11.
- 5h\nNote: [BEO setup] NOV06 GP BEO County of GP Fire Services Nov 6-8th\, 
- 26 Grande\n\nSound in Town - Erica Fisher
-LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
- GP Pomeroy Hotel\, Grande Ballroom
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV05 GP BEO County of GP 4th & 5th
  \, 2026 Salon C 1081741
 DTSTART;TZID=America/Dawson_Creek:20261105T160000
 DTEND;TZID=America/Dawson_Creek:20261105T164500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6685@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV05 GP BEO County
   of GP 4th & 5th\, 2026 Salon C 1081741\nAllocated: 0.8h\nNote: [BEO strik
@@ -130,7 +116,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV06 GP BEO County of GP Fire Serv
  ices Nov 6-8th\, 26 Salon Ballroom 1053581
 DTSTART;TZID=America/Dawson_Creek:20261105T160000
 DTEND;TZID=America/Dawson_Creek:20261106T033000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6714@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV06 GP BEO County
   of GP Fire Services Nov 6-8th\, 26 Salon Ballroom 1053581\nAllocated: 11.
@@ -140,25 +126,25 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
  GP Pomeroy Hotel\, Salon Ballroom
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV07 GP BEO County of GP Fire Serv
- ices Nov 6-8th\, 26 Salon C 1053581
-DTSTART;TZID=America/Dawson_Creek:20261106T160000
-DTEND;TZID=America/Dawson_Creek:20261107T050000
-DTSTAMP:20261205T171023Z
-UID:planning-slot-6692@soundintown.com
-DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV07 GP BEO County
-  of GP Fire Services Nov 6-8th\, 26 Salon C 1053581\nAllocated: 13.0h\nNot
- e: [BEO setup] NOV07 GP BEO County of GP Fire Services Nov 6-8th\, 26 Salo
- n \n\nSound in Town - Erica Fisher
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV06 GP BEO WUI Symposium - County
+  of Grande Prairie Grande Ballroom 1053581
+DTSTART;TZID=America/Dawson_Creek:20261105T160000
+DTEND;TZID=America/Dawson_Creek:20261106T033000
+DTSTAMP:20261206T013950Z
+UID:planning-slot-6686@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV06 GP BEO WUI Sy
+ mposium - County of Grande Prairie Grande Ballroom 1053581\nAllocated: 11.
+ 5h\nNote: [BEO setup] NOV06 GP BEO County of GP Fire Services Nov 6-8th\, 
+ 26 Grande\n\nSound in Town - Erica Fisher
 LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
- GP Pomeroy Hotel\, Salon C
+ GP Pomeroy Hotel\, Grande Ballroom
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV07 GP BEO County of GP Fire Serv
  ices Nov 6-8th\, 26 Boardroom 1053581
 DTSTART;TZID=America/Dawson_Creek:20261106T160000
 DTEND;TZID=America/Dawson_Creek:20261107T050000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6677@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV07 GP BEO County
   of GP Fire Services Nov 6-8th\, 26 Boardroom 1053581\nAllocated: 13.0h\nN
@@ -169,24 +155,10 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV07 GP BEO County of GP Fire Serv
- ices Nov 6-8th\, 26 Willow 1053581
-DTSTART;TZID=America/Dawson_Creek:20261106T160000
-DTEND;TZID=America/Dawson_Creek:20261107T050000
-DTSTAMP:20261205T171023Z
-UID:planning-slot-6695@soundintown.com
-DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV07 GP BEO County
-  of GP Fire Services Nov 6-8th\, 26 Willow 1053581\nAllocated: 13.0h\nNote
- : [BEO setup] NOV07 GP BEO County of GP Fire Services Nov 6-8th\, 26 Willo
- w\n\nSound in Town - Erica Fisher
-LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
- GP Pomeroy Hotel\, Willow Room
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV07 GP BEO County of GP Fire Serv
  ices Nov 6-8th\, 26 Salon AB 1053581
 DTSTART;TZID=America/Dawson_Creek:20261106T160000
 DTEND;TZID=America/Dawson_Creek:20261107T040000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6698@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV07 GP BEO County
   of GP Fire Services Nov 6-8th\, 26 Salon AB 1053581\nAllocated: 12.0h\nNo
@@ -197,10 +169,24 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV07 GP BEO County of GP Fire Serv
+ ices Nov 6-8th\, 26 Willow 1053581
+DTSTART;TZID=America/Dawson_Creek:20261106T160000
+DTEND;TZID=America/Dawson_Creek:20261107T050000
+DTSTAMP:20261206T013950Z
+UID:planning-slot-6695@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV07 GP BEO County
+  of GP Fire Services Nov 6-8th\, 26 Willow 1053581\nAllocated: 13.0h\nNote
+ : [BEO setup] NOV07 GP BEO County of GP Fire Services Nov 6-8th\, 26 Willo
+ w\n\nSound in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Willow Room
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV07 GP BEO County of GP Fire Serv
  ices Nov 6-8th\, 26 Poplar 1053581
 DTSTART;TZID=America/Dawson_Creek:20261106T160000
 DTEND;TZID=America/Dawson_Creek:20261107T050000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6689@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV07 GP BEO County
   of GP Fire Services Nov 6-8th\, 26 Poplar 1053581\nAllocated: 13.0h\nNote
@@ -210,11 +196,39 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
  GP Pomeroy Hotel\, Poplar Room
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV07 GP BEO County of GP Fire Serv
+ ices Nov 6-8th\, 26 Salon C 1053581
+DTSTART;TZID=America/Dawson_Creek:20261106T160000
+DTEND;TZID=America/Dawson_Creek:20261107T050000
+DTSTAMP:20261206T013950Z
+UID:planning-slot-6692@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV07 GP BEO County
+  of GP Fire Services Nov 6-8th\, 26 Salon C 1053581\nAllocated: 13.0h\nNot
+ e: [BEO setup] NOV07 GP BEO County of GP Fire Services Nov 6-8th\, 26 Salo
+ n \n\nSound in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Salon C
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV06 GP BEO County of GP Fire Serv
+ ices Nov 6-8th\, 26 Salon Ballroom 1053581
+DTSTART;TZID=America/Dawson_Creek:20261106T230000
+DTEND;TZID=America/Dawson_Creek:20261106T234500
+DTSTAMP:20261206T013950Z
+UID:planning-slot-6716@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV06 GP BEO County
+  of GP Fire Services Nov 6-8th\, 26 Salon Ballroom 1053581\nAllocated: 0.8
+ h\nNote: [BEO strike] NOV06 GP BEO County of GP Fire Services Nov 6-8th\, 
+ 26 Salon \n\nSound in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Salon Ballroom
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV06 GP BEO WUI Symposium - County
   of Grande Prairie Grande Ballroom 1053581
 DTSTART;TZID=America/Dawson_Creek:20261106T230000
 DTEND;TZID=America/Dawson_Creek:20261106T234500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6688@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV06 GP BEO WUI Sy
  mposium - County of Grande Prairie Grande Ballroom 1053581\nAllocated: 0.8
@@ -228,7 +242,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV07 GP BEO Refresh Ministries Gra
  nde Ballroom 642700
 DTSTART;TZID=America/Dawson_Creek:20261106T230000
 DTEND;TZID=America/Dawson_Creek:20261107T143000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6711@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV07 GP BEO Refres
  h Ministries Grande Ballroom 642700\nAllocated: 8.0h\nNote: [BEO setup] NO
@@ -238,39 +252,11 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
  GP Pomeroy Hotel\, Grande Ballroom
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV06 GP BEO County of GP Fire Serv
- ices Nov 6-8th\, 26 Salon Ballroom 1053581
-DTSTART;TZID=America/Dawson_Creek:20261106T230000
-DTEND;TZID=America/Dawson_Creek:20261106T234500
-DTSTAMP:20261205T171023Z
-UID:planning-slot-6716@soundintown.com
-DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV06 GP BEO County
-  of GP Fire Services Nov 6-8th\, 26 Salon Ballroom 1053581\nAllocated: 0.8
- h\nNote: [BEO strike] NOV06 GP BEO County of GP Fire Services Nov 6-8th\, 
- 26 Salon \n\nSound in Town - Erica Fisher
-LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
- GP Pomeroy Hotel\, Salon Ballroom
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV07 GP BEO County of GP Fire Serv
- ices Nov 6-8th\, 26 Willow 1053581
-DTSTART;TZID=America/Dawson_Creek:20261107T160000
-DTEND;TZID=America/Dawson_Creek:20261107T164500
-DTSTAMP:20261205T171023Z
-UID:planning-slot-6697@soundintown.com
-DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV07 GP BEO County
-  of GP Fire Services Nov 6-8th\, 26 Willow 1053581\nAllocated: 0.8h\nNote:
-  [BEO strike] NOV07 GP BEO County of GP Fire Services Nov 6-8th\, 26 Willo
- w\n\nSound in Town - Erica Fisher
-LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
- GP Pomeroy Hotel\, Willow Room
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV07 GP BEO County of GP Fire Serv
  ices Nov 6-8th\, 26 Poplar 1053581
 DTSTART;TZID=America/Dawson_Creek:20261107T160000
 DTEND;TZID=America/Dawson_Creek:20261107T164500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6691@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV07 GP BEO County
   of GP Fire Services Nov 6-8th\, 26 Poplar 1053581\nAllocated: 0.8h\nNote:
@@ -281,10 +267,38 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV07 GP BEO County of GP Fire Serv
+ ices Nov 6-8th\, 26 Willow 1053581
+DTSTART;TZID=America/Dawson_Creek:20261107T160000
+DTEND;TZID=America/Dawson_Creek:20261107T164500
+DTSTAMP:20261206T013950Z
+UID:planning-slot-6697@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV07 GP BEO County
+  of GP Fire Services Nov 6-8th\, 26 Willow 1053581\nAllocated: 0.8h\nNote:
+  [BEO strike] NOV07 GP BEO County of GP Fire Services Nov 6-8th\, 26 Willo
+ w\n\nSound in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Willow Room
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV07 GP BEO County of GP Fire Serv
+ ices Nov 6-8th\, 26 Salon AB 1053581
+DTSTART;TZID=America/Dawson_Creek:20261107T160000
+DTEND;TZID=America/Dawson_Creek:20261107T164500
+DTSTAMP:20261206T013950Z
+UID:planning-slot-6700@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV07 GP BEO County
+  of GP Fire Services Nov 6-8th\, 26 Salon AB 1053581\nAllocated: 0.8h\nNot
+ e: [BEO strike] NOV07 GP BEO County of GP Fire Services Nov 6-8th\, 26 Sal
+ on \n\nSound in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Salon AB
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV07 GP BEO County of GP Fire Serv
  ices Nov 6-8th\, 26 Salon C 1053581
 DTSTART;TZID=America/Dawson_Creek:20261107T160000
 DTEND;TZID=America/Dawson_Creek:20261107T164500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6694@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV07 GP BEO County
   of GP Fire Services Nov 6-8th\, 26 Salon C 1053581\nAllocated: 0.8h\nNote
@@ -298,7 +312,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV07 GP BEO County of GP Fire Serv
  ices Nov 6-8th\, 26 Boardroom 1053581
 DTSTART;TZID=America/Dawson_Creek:20261107T160000
 DTEND;TZID=America/Dawson_Creek:20261107T164500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6679@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV07 GP BEO County
   of GP Fire Services Nov 6-8th\, 26 Boardroom 1053581\nAllocated: 0.8h\nNo
@@ -308,25 +322,11 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
  GP Pomeroy Hotel\, Board Room
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV07 GP BEO County of GP Fire Serv
- ices Nov 6-8th\, 26 Salon AB 1053581
-DTSTART;TZID=America/Dawson_Creek:20261107T160000
-DTEND;TZID=America/Dawson_Creek:20261107T164500
-DTSTAMP:20261205T171023Z
-UID:planning-slot-6700@soundintown.com
-DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV07 GP BEO County
-  of GP Fire Services Nov 6-8th\, 26 Salon AB 1053581\nAllocated: 0.8h\nNot
- e: [BEO strike] NOV07 GP BEO County of GP Fire Services Nov 6-8th\, 26 Sal
- on \n\nSound in Town - Erica Fisher
-LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
- GP Pomeroy Hotel\, Salon AB
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV07 GP BEO Refresh Ministries Gra
  nde Ballroom 642700
 DTSTART;TZID=America/Dawson_Creek:20261107T210000
 DTEND;TZID=America/Dawson_Creek:20261107T214500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6713@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV07 GP BEO Refres
  h Ministries Grande Ballroom 642700\nNote: [BEO strike] NOV07 GP BEO Refre
@@ -336,38 +336,10 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV08 GP BEO County of GP Fire Serv
- ices Nov 6-8th\, 26 Salon AB 1053581
-DTSTART;TZID=America/Dawson_Creek:20261108T160000
-DTEND;TZID=America/Dawson_Creek:20261108T164500
-DTSTAMP:20261205T171023Z
-UID:planning-slot-6710@soundintown.com
-DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV08 GP BEO County
-  of GP Fire Services Nov 6-8th\, 26 Salon AB 1053581\nAllocated: 0.8h\nNot
- e: [BEO strike] NOV08 GP BEO County of GP Fire Services Nov 6-8th\, 26 Sal
- on \n\nSound in Town - Erica Fisher
-LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
- GP Pomeroy Hotel\, Salon AB
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV08 GP BEO County of GP Fire Serv
- ices Nov 6-8th\, 26 Boardroom 1053581
-DTSTART;TZID=America/Dawson_Creek:20261108T160000
-DTEND;TZID=America/Dawson_Creek:20261108T164500
-DTSTAMP:20261205T171023Z
-UID:planning-slot-6704@soundintown.com
-DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV08 GP BEO County
-  of GP Fire Services Nov 6-8th\, 26 Boardroom 1053581\nAllocated: 0.8h\nNo
- te: [BEO strike] NOV08 GP BEO County of GP Fire Services Nov 6-8th\, 26 Bo
- ardr\n\nSound in Town - Erica Fisher
-LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
- GP Pomeroy Hotel\, Board Room
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV08 GP BEO County of GP Fire Serv
  ices Nov 6-8th\, 26 Salon C 1053581
 DTSTART;TZID=America/Dawson_Creek:20261108T160000
 DTEND;TZID=America/Dawson_Creek:20261108T164500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6702@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV08 GP BEO County
   of GP Fire Services Nov 6-8th\, 26 Salon C 1053581\nAllocated: 0.8h\nNote
@@ -378,24 +350,38 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV08 GP BEO County of GP Fire Serv
- ices Nov 6-8th\, 26 Willow 1053581
+ ices Nov 6-8th\, 26 Boardroom 1053581
 DTSTART;TZID=America/Dawson_Creek:20261108T160000
 DTEND;TZID=America/Dawson_Creek:20261108T164500
-DTSTAMP:20261205T171023Z
-UID:planning-slot-6706@soundintown.com
+DTSTAMP:20261206T013950Z
+UID:planning-slot-6704@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV08 GP BEO County
-  of GP Fire Services Nov 6-8th\, 26 Willow 1053581\nAllocated: 0.8h\nNote:
-  [BEO strike] NOV08 GP BEO County of GP Fire Services Nov 6-8th\, 26 Willo
- w\n\nSound in Town - Erica Fisher
+  of GP Fire Services Nov 6-8th\, 26 Boardroom 1053581\nAllocated: 0.8h\nNo
+ te: [BEO strike] NOV08 GP BEO County of GP Fire Services Nov 6-8th\, 26 Bo
+ ardr\n\nSound in Town - Erica Fisher
 LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
- GP Pomeroy Hotel\, Willow Room
+ GP Pomeroy Hotel\, Board Room
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV08 GP BEO County of GP Fire Serv
+ ices Nov 6-8th\, 26 Salon AB 1053581
+DTSTART;TZID=America/Dawson_Creek:20261108T160000
+DTEND;TZID=America/Dawson_Creek:20261108T164500
+DTSTAMP:20261206T013950Z
+UID:planning-slot-6710@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV08 GP BEO County
+  of GP Fire Services Nov 6-8th\, 26 Salon AB 1053581\nAllocated: 0.8h\nNot
+ e: [BEO strike] NOV08 GP BEO County of GP Fire Services Nov 6-8th\, 26 Sal
+ on \n\nSound in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Salon AB
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV08 GP BEO County of GP Fire Serv
  ices Nov 6-8th\, 26 Poplar 1053581
 DTSTART;TZID=America/Dawson_Creek:20261108T160000
 DTEND;TZID=America/Dawson_Creek:20261108T164500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6708@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV08 GP BEO County
   of GP Fire Services Nov 6-8th\, 26 Poplar 1053581\nAllocated: 0.8h\nNote:
@@ -405,11 +391,25 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
  GP Pomeroy Hotel\, Poplar Room
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV08 GP BEO County of GP Fire Serv
+ ices Nov 6-8th\, 26 Willow 1053581
+DTSTART;TZID=America/Dawson_Creek:20261108T160000
+DTEND;TZID=America/Dawson_Creek:20261108T164500
+DTSTAMP:20261206T013950Z
+UID:planning-slot-6706@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV08 GP BEO County
+  of GP Fire Services Nov 6-8th\, 26 Willow 1053581\nAllocated: 0.8h\nNote:
+  [BEO strike] NOV08 GP BEO County of GP Fire Services Nov 6-8th\, 26 Willo
+ w\n\nSound in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Willow Room
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV12 GP BEO Swan City FC Nov 12th
  \, 2026 Poplar 1129822
 DTSTART;TZID=America/Dawson_Creek:20261111T160000
 DTEND;TZID=America/Dawson_Creek:20261112T153000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6748@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV12 GP BEO Swan C
  ity FC Nov 12th\, 2026 Poplar 1129822\nAllocated: 15.0h\nNote: [BEO setup]
@@ -423,7 +423,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV13 GP BEO Pub Night Grande Ballr
  oom 1107681
 DTSTART;TZID=America/Dawson_Creek:20261112T160000
 DTEND;TZID=America/Dawson_Creek:20261113T143000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6751@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV13 GP BEO Pub Ni
  ght Grande Ballroom 1107681\nAllocated: 15.0h\nNote: [BEO setup] NOV13 GP 
@@ -436,7 +436,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV12 GP BEO Swan City FC Nov 12th
  \, 2026 Poplar 1129822
 DTSTART;TZID=America/Dawson_Creek:20261112T210000
 DTEND;TZID=America/Dawson_Creek:20261112T214500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6750@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV12 GP BEO Swan C
  ity FC Nov 12th\, 2026 Poplar 1129822\nAllocated: 0.8h\nNote: [BEO strike]
@@ -450,7 +450,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV14 GP BEO 2026 Vision Credit Uni
  on Holiday Party Poplar 674801
 DTSTART;TZID=America/Dawson_Creek:20261113T160000
 DTEND;TZID=America/Dawson_Creek:20261114T140000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6754@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV14 GP BEO 2026 V
  ision Credit Union Holiday Party Poplar 674801\nAllocated: 15.0h\nNote: [B
@@ -460,11 +460,25 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
  GP Pomeroy Hotel\, Poplar Room
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV14 GP BEO 2026 New Horizon Co-Op
+  Christmas Party Grande Ballroom 1175796
+DTSTART;TZID=America/Dawson_Creek:20261114T010000
+DTEND;TZID=America/Dawson_Creek:20261114T140000
+DTSTAMP:20261206T013950Z
+UID:planning-slot-6767@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV14 GP BEO 2026 N
+ ew Horizon Co-Op Christmas Party Grande Ballroom 1175796\nAllocated: 8.0h
+ \nNote: [BEO setup] NOV14 GP BEO 2026 New Horizon Co-Op Christmas Party Gr
+ ande B\n\nSound in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Grande Ballroom
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV13 GP BEO Pub Night Grande Ballr
  oom 1107681
 DTSTART;TZID=America/Dawson_Creek:20261114T010000
 DTEND;TZID=America/Dawson_Creek:20261114T014500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6753@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV13 GP BEO Pub Ni
  ght Grande Ballroom 1107681\nAllocated: 0.8h\nNote: [BEO strike] NOV13 GP 
@@ -475,23 +489,9 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV14 GP BEO 2026 New Horizon Co-Op
   Christmas Party Grande Ballroom 1175796
-DTSTART;TZID=America/Dawson_Creek:20261114T010000
-DTEND;TZID=America/Dawson_Creek:20261114T140000
-DTSTAMP:20261205T171023Z
-UID:planning-slot-6767@soundintown.com
-DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV14 GP BEO 2026 N
- ew Horizon Co-Op Christmas Party Grande Ballroom 1175796\nAllocated: 8.0h
- \nNote: [BEO setup] NOV14 GP BEO 2026 New Horizon Co-Op Christmas Party Gr
- ande B\n\nSound in Town - Erica Fisher
-LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
- GP Pomeroy Hotel\, Grande Ballroom
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV14 GP BEO 2026 New Horizon Co-Op
-  Christmas Party Grande Ballroom 1175796
 DTSTART;TZID=America/Dawson_Creek:20261115T010000
 DTEND;TZID=America/Dawson_Creek:20261115T014500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6769@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV14 GP BEO 2026 N
  ew Horizon Co-Op Christmas Party Grande Ballroom 1175796\nAllocated: 0.8h
@@ -505,7 +505,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV14 GP BEO 2026 Vision Credit Uni
  on Holiday Party Poplar 674801
 DTSTART;TZID=America/Dawson_Creek:20261115T010000
 DTEND;TZID=America/Dawson_Creek:20261115T014500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6756@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV14 GP BEO 2026 V
  ision Credit Union Holiday Party Poplar 674801\nAllocated: 0.8h\nNote: [BE
@@ -515,25 +515,11 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
  GP Pomeroy Hotel\, Poplar Room
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV17 GP BEO Alberta Pulse Nov 17th
- \, 2026 Poplar 1058063
-DTSTART;TZID=America/Dawson_Creek:20261116T160000
-DTEND;TZID=America/Dawson_Creek:20261117T040000
-DTSTAMP:20261205T171023Z
-UID:planning-slot-6837@soundintown.com
-DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV17 GP BEO Albert
- a Pulse Nov 17th\, 2026 Poplar 1058063\nAllocated: 12.0h\nNote: [BEO setup
- ] NOV17 GP BEO Alberta Pulse Nov 17th\, 2026 Poplar 1058063\n\nSound in To
- wn - Erica Fisher
-LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
- GP Pomeroy Hotel\, Poplar Room
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV17 GP BEO Make-A-Wish Canada Gra
  nde Ballroom 712751
 DTSTART;TZID=America/Dawson_Creek:20261116T160000
 DTEND;TZID=America/Dawson_Creek:20261117T030000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6834@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV17 GP BEO Make-A
  -Wish Canada Grande Ballroom 712751\nAllocated: 11.0h\nNote: [BEO setup] N
@@ -543,11 +529,25 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
  GP Pomeroy Hotel\, Grande Ballroom
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV17 GP BEO Alberta Pulse Nov 17th
+ \, 2026 Poplar 1058063
+DTSTART;TZID=America/Dawson_Creek:20261116T160000
+DTEND;TZID=America/Dawson_Creek:20261117T040000
+DTSTAMP:20261206T013950Z
+UID:planning-slot-6837@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV17 GP BEO Albert
+ a Pulse Nov 17th\, 2026 Poplar 1058063\nAllocated: 12.0h\nNote: [BEO setup
+ ] NOV17 GP BEO Alberta Pulse Nov 17th\, 2026 Poplar 1058063\n\nSound in To
+ wn - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Poplar Room
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV18 GP BEO Burnham Law Group Gran
  de Ballroom 1 1174632
 DTSTART;TZID=America/Dawson_Creek:20261117T100000
 DTEND;TZID=America/Dawson_Creek:20261118T140000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6843@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV18 GP BEO Burnha
  m Law Group Grande Ballroom 1 1174632\nAllocated: 16.0h\nNote: [BEO setup]
@@ -561,7 +561,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV17 GP BEO Make-A-Wish Canada Gra
  nde Ballroom 712751
 DTSTART;TZID=America/Dawson_Creek:20261117T100000
 DTEND;TZID=America/Dawson_Creek:20261117T104500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6836@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV17 GP BEO Make-A
  -Wish Canada Grande Ballroom 712751\nAllocated: 0.8h\nNote: [BEO strike] N
@@ -575,7 +575,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV17 GP BEO Alberta Pulse Nov 17th
  \, 2026 Poplar 1058063
 DTSTART;TZID=America/Dawson_Creek:20261117T140000
 DTEND;TZID=America/Dawson_Creek:20261117T144500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6839@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV17 GP BEO Albert
  a Pulse Nov 17th\, 2026 Poplar 1058063\nAllocated: 0.8h\nNote: [BEO strike
@@ -589,7 +589,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV18 GP BEO Cenovus Energy Boardro
  om 1169785
 DTSTART;TZID=America/Dawson_Creek:20261117T160000
 DTEND;TZID=America/Dawson_Creek:20261118T043000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6840@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV18 GP BEO Cenovu
  s Energy Boardroom 1169785\nAllocated: 12.5h\nNote: [BEO setup] NOV18 GP B
@@ -602,7 +602,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV18 GP BEO Cenovus Energy Boardro
  om 1169785
 DTSTART;TZID=America/Dawson_Creek:20261118T110000
 DTEND;TZID=America/Dawson_Creek:20261118T114500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6842@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV18 GP BEO Cenovu
  s Energy Boardroom 1169785\nAllocated: 0.8h\nNote: [BEO strike] NOV18 GP B
@@ -615,7 +615,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV18 GP BEO Burnham Law Group Gran
  de Ballroom 1 1174632
 DTSTART;TZID=America/Dawson_Creek:20261118T210000
 DTEND;TZID=America/Dawson_Creek:20261118T214500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6845@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV18 GP BEO Burnha
  m Law Group Grande Ballroom 1 1174632\nAllocated: 0.8h\nNote: [BEO strike]
@@ -629,7 +629,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV20 GP BEO Fraction Energy Christ
  mas Party 2026 Grande Ballroom 709346
 DTSTART;TZID=America/Dawson_Creek:20261119T160000
 DTEND;TZID=America/Dawson_Creek:20261120T140000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6957@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV20 GP BEO Fracti
  on Energy Christmas Party 2026 Grande Ballroom 709346\nAllocated: 15.0h\nN
@@ -640,24 +640,10 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV21 GP BEO Parallele Alberta Nov 
- 21st\, 2026 Salon C 1133494
-DTSTART;TZID=America/Dawson_Creek:20261120T160000
-DTEND;TZID=America/Dawson_Creek:20261121T053000
-DTSTAMP:20261205T171023Z
-UID:planning-slot-6846@soundintown.com
-DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV21 GP BEO Parall
- ele Alberta Nov 21st\, 2026 Salon C 1133494\nAllocated: 13.5h\nNote: [BEO 
- setup] NOV21 GP BEO Parallele Alberta Nov 21st\, 2026 Salon C 113349\n\nSo
- und in Town - Erica Fisher
-LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
- GP Pomeroy Hotel\, Salon C
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV21 GP BEO Parallele Alberta Nov 
  21st\, 2026 Salon AB 1133494
 DTSTART;TZID=America/Dawson_Creek:20261120T160000
 DTEND;TZID=America/Dawson_Creek:20261121T053000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6960@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV21 GP BEO Parall
  ele Alberta Nov 21st\, 2026 Salon AB 1133494\nAllocated: 13.5h\nNote: [BEO
@@ -671,7 +657,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV21 GP BEO Kelly Lake First Natio
  n Boardroom 1183172
 DTSTART;TZID=America/Dawson_Creek:20261120T160000
 DTEND;TZID=America/Dawson_Creek:20261121T100000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6976@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV21 GP BEO Kelly 
  Lake First Nation Boardroom 1183172\nAllocated: 15.0h\nNote: [BEO setup] N
@@ -681,11 +667,25 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
  GP Pomeroy Hotel\, Board Room
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV21 GP BEO Parallele Alberta Nov 
+ 21st\, 2026 Salon C 1133494
+DTSTART;TZID=America/Dawson_Creek:20261120T160000
+DTEND;TZID=America/Dawson_Creek:20261121T053000
+DTSTAMP:20261206T013950Z
+UID:planning-slot-6846@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV21 GP BEO Parall
+ ele Alberta Nov 21st\, 2026 Salon C 1133494\nAllocated: 13.5h\nNote: [BEO 
+ setup] NOV21 GP BEO Parallele Alberta Nov 21st\, 2026 Salon C 113349\n\nSo
+ und in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Salon C
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV20 GP BEO Fraction Energy Christ
  mas Party 2026 Grande Ballroom 709346
 DTSTART;TZID=America/Dawson_Creek:20261121T010000
 DTEND;TZID=America/Dawson_Creek:20261121T014500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6959@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV20 GP BEO Fracti
  on Energy Christmas Party 2026 Grande Ballroom 709346\nAllocated: 0.8h\nNo
@@ -699,7 +699,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV21 GP BEO Parallele Alberta Nov
  21st\, 2026 Salon C 1133494
 DTSTART;TZID=America/Dawson_Creek:20261121T163000
 DTEND;TZID=America/Dawson_Creek:20261121T171500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6848@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV21 GP BEO Parall
  ele Alberta Nov 21st\, 2026 Salon C 1133494\nAllocated: 0.8h\nNote: [BEO s
@@ -713,7 +713,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV21 GP BEO Kelly Lake First Natio
  n Boardroom 1183172
 DTSTART;TZID=America/Dawson_Creek:20261121T163000
 DTEND;TZID=America/Dawson_Creek:20261121T171500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6978@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV21 GP BEO Kelly 
  Lake First Nation Boardroom 1183172\nAllocated: 0.8h\nNote: [BEO strike] N
@@ -727,7 +727,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV21 GP BEO Parallele Alberta Nov
  21st\, 2026 Salon AB 1133494
 DTSTART;TZID=America/Dawson_Creek:20261121T163000
 DTEND;TZID=America/Dawson_Creek:20261121T171500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6962@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV21 GP BEO Parall
  ele Alberta Nov 21st\, 2026 Salon AB 1133494\nAllocated: 0.8h\nNote: [BEO 
@@ -741,7 +741,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV24 GP BEO Lily Canada Meeting No
  v 24th\, 2026 Willow 1168630
 DTSTART;TZID=America/Dawson_Creek:20261123T160000
 DTEND;TZID=America/Dawson_Creek:20261124T140000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6942@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV24 GP BEO Lily C
  anada Meeting Nov 24th\, 2026 Willow 1168630\nAllocated: 15.0h\nNote: [BEO
@@ -755,7 +755,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV24 GP BEO Two Twelve Meeting Nov
   24th 2026 Boardroom 1181131
 DTSTART;TZID=America/Dawson_Creek:20261123T160000
 DTEND;TZID=America/Dawson_Creek:20261124T053000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6939@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV24 GP BEO Two Tw
  elve Meeting Nov 24th 2026 Boardroom 1181131\nAllocated: 13.5h\nNote: [BEO
@@ -769,7 +769,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV24 GP BEO Two Twelve Meeting Nov
   24th 2026 Boardroom 1181131
 DTSTART;TZID=America/Dawson_Creek:20261124T120000
 DTEND;TZID=America/Dawson_Creek:20261124T124500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6941@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV24 GP BEO Two Tw
  elve Meeting Nov 24th 2026 Boardroom 1181131\nAllocated: 0.8h\nNote: [BEO 
@@ -783,7 +783,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV24 GP BEO Lily Canada Meeting No
  v 24th\, 2026 Willow 1168630
 DTSTART;TZID=America/Dawson_Creek:20261124T210000
 DTEND;TZID=America/Dawson_Creek:20261124T214500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6944@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV24 GP BEO Lily C
  anada Meeting Nov 24th\, 2026 Willow 1168630\nAllocated: 0.8h\nNote: [BEO 
@@ -793,25 +793,11 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
  GP Pomeroy Hotel\, Willow Room
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV26 GP BEO Connect on farm Nov 26
- th\, 2026 Salon AB 1168072
-DTSTART;TZID=America/Dawson_Creek:20261125T160000
-DTEND;TZID=America/Dawson_Creek:20261126T113000
-DTSTAMP:20261205T171023Z
-UID:planning-slot-6948@soundintown.com
-DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV26 GP BEO Connec
- t on farm Nov 26th\, 2026 Salon AB 1168072\nAllocated: 15.0h\nNote: [BEO s
- etup] NOV26 GP BEO Connect on farm Nov 26th\, 2026 Salon AB 1168072\n\nSou
- nd in Town - Erica Fisher
-LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
- GP Pomeroy Hotel\, Salon AB
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV26 GP BEO GC Fibers Poplar 11703
  14
 DTSTART;TZID=America/Dawson_Creek:20261125T160000
 DTEND;TZID=America/Dawson_Creek:20261126T043000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-7007@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV26 GP BEO GC Fib
  ers Poplar 1170314\nAllocated: 12.5h\nNote: [BEO setup] NOV26 GP BEO GC Fi
@@ -824,7 +810,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV26 GP BEO Scotia Bank Christmas
  Party Nov 2026 Salon C 1130414
 DTSTART;TZID=America/Dawson_Creek:20261125T160000
 DTEND;TZID=America/Dawson_Creek:20261126T130000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6945@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV26 GP BEO Scotia
   Bank Christmas Party Nov 2026 Salon C 1130414\nAllocated: 15.0h\nNote: [B
@@ -834,11 +820,25 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
  GP Pomeroy Hotel\, Salon C
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV26 GP BEO Connect on farm Nov 26
+ th\, 2026 Salon AB 1168072
+DTSTART;TZID=America/Dawson_Creek:20261125T160000
+DTEND;TZID=America/Dawson_Creek:20261126T113000
+DTSTAMP:20261206T013950Z
+UID:planning-slot-6948@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV26 GP BEO Connec
+ t on farm Nov 26th\, 2026 Salon AB 1168072\nAllocated: 15.0h\nNote: [BEO s
+ etup] NOV26 GP BEO Connect on farm Nov 26th\, 2026 Salon AB 1168072\n\nSou
+ nd in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Salon AB
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV26 GP BEO GC Fibers Poplar 11703
  14
 DTSTART;TZID=America/Dawson_Creek:20261126T150000
 DTEND;TZID=America/Dawson_Creek:20261126T154500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-7009@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV26 GP BEO GC Fib
  ers Poplar 1170314\nAllocated: 0.8h\nNote: [BEO strike] NOV26 GP BEO GC Fi
@@ -851,7 +851,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV27 GP BEO Pembina Pipeline Grand
  e Ballroom 666580
 DTSTART;TZID=America/Dawson_Creek:20261126T160000
 DTEND;TZID=America/Dawson_Creek:20261127T143000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6951@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV27 GP BEO Pembin
  a Pipeline Grande Ballroom 666580\nAllocated: 15.0h\nNote: [BEO setup] NOV
@@ -865,7 +865,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV27 GP BEO Little Red River Cree
  Nation Salon A 1182569
 DTSTART;TZID=America/Dawson_Creek:20261126T180000
 DTEND;TZID=America/Dawson_Creek:20261127T090000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-7033@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV27 GP BEO Little
   Red River Cree Nation Salon A 1182569\nAllocated: 13.0h\nNote: [BEO setup
@@ -879,7 +879,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV26 GP BEO Connect on farm Nov 26
  th\, 2026 Salon AB 1168072
 DTSTART;TZID=America/Dawson_Creek:20261126T180000
 DTEND;TZID=America/Dawson_Creek:20261126T184500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6950@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV26 GP BEO Connec
  t on farm Nov 26th\, 2026 Salon AB 1168072\nAllocated: 0.8h\nNote: [BEO st
@@ -893,7 +893,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV26 GP BEO Scotia Bank Christmas
  Party Nov 2026 Salon C 1130414
 DTSTART;TZID=America/Dawson_Creek:20261126T230000
 DTEND;TZID=America/Dawson_Creek:20261126T234500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6947@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV26 GP BEO Scotia
   Bank Christmas Party Nov 2026 Salon C 1130414\nAllocated: 0.8h\nNote: [BE
@@ -907,7 +907,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV27 GP BEO Little Red River Cree
  Nation Salon A 1182569
 DTSTART;TZID=America/Dawson_Creek:20261127T190000
 DTEND;TZID=America/Dawson_Creek:20261127T194500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-7035@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV27 GP BEO Little
   Red River Cree Nation Salon A 1182569\nAllocated: 0.8h\nNote: [BEO strike
@@ -921,7 +921,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV27 GP BEO Pembina Pipeline Grand
  e Ballroom 666580
 DTSTART;TZID=America/Dawson_Creek:20261128T010000
 DTEND;TZID=America/Dawson_Creek:20261128T014500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6953@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV27 GP BEO Pembin
  a Pipeline Grande Ballroom 666580\nAllocated: 0.8h\nNote: [BEO strike] NOV
@@ -935,7 +935,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV28 GP BEO Wapiti Gravel Services
   a Division of N.P Grande Ballroom 699907
 DTSTART;TZID=America/Dawson_Creek:20261128T010000
 DTEND;TZID=America/Dawson_Creek:20261128T143000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6954@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV28 GP BEO Wapiti
   Gravel Services a Division of N.P Grande Ballroom 699907\nAllocated: 8.0h
@@ -949,7 +949,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - NOV28 GP BEO Wapiti Gravel Services
   a Division of N.P Grande Ballroom 699907
 DTSTART;TZID=America/Dawson_Creek:20261129T010000
 DTEND;TZID=America/Dawson_Creek:20261129T014500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-6956@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: NOV28 GP BEO Wapiti
   Gravel Services a Division of N.P Grande Ballroom 699907\nAllocated: 0.8h
@@ -963,7 +963,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC01 GP BEO Two Twelve Meeting Dec
   1st 2026 Boardroom 1181775
 DTSTART;TZID=America/Dawson_Creek:20261130T160000
 DTEND;TZID=America/Dawson_Creek:20261201T053000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-7060@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC01 GP BEO Two Tw
  elve Meeting Dec 1st 2026 Boardroom 1181775\nAllocated: 13.5h\nNote: [BEO 
@@ -977,7 +977,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC01 GP BEO Two Twelve Meeting Dec
   1st 2026 Boardroom 1181775
 DTSTART;TZID=America/Dawson_Creek:20261201T120000
 DTEND;TZID=America/Dawson_Creek:20261201T124500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-7062@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC01 GP BEO Two Tw
  elve Meeting Dec 1st 2026 Boardroom 1181775\nAllocated: 0.8h\nNote: [BEO s
@@ -991,7 +991,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC02 GP BEO Native Counselling Ser
  vices Of AB Dec 26 Willow 1175575
 DTSTART;TZID=America/Dawson_Creek:20261201T160000
 DTEND;TZID=America/Dawson_Creek:20261202T050000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-7063@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC02 GP BEO Native
   Counselling Services Of AB Dec 26 Willow 1175575\nAllocated: 13.0h\nNote:
@@ -1005,7 +1005,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC02 GP BEO PWA Titans Football Di
  nner Dec 2nd\,2026 Grande Ballroom 1079119
 DTSTART;TZID=America/Dawson_Creek:20261201T160000
 DTEND;TZID=America/Dawson_Creek:20261202T140000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-7066@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC02 GP BEO PWA Ti
  tans Football Dinner Dec 2nd\,2026 Grande Ballroom 1079119\nAllocated: 15.
@@ -1019,7 +1019,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC02 GP BEO Native Counselling Ser
  vices Of AB Dec 26 Willow 1175575
 DTSTART;TZID=America/Dawson_Creek:20261202T153000
 DTEND;TZID=America/Dawson_Creek:20261202T161500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-7065@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC02 GP BEO Native
   Counselling Services Of AB Dec 26 Willow 1175575\nAllocated: 0.8h\nNote: 
@@ -1029,25 +1029,11 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
  GP Pomeroy Hotel\, Willow Room
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC03 GP BEO McDonald's R.E.D. Hold
- ing 2026 Grande Ballroom 1103880
-DTSTART;TZID=America/Dawson_Creek:20261203T000000
-DTEND;TZID=America/Dawson_Creek:20261203T130000
-DTSTAMP:20261205T171023Z
-UID:planning-slot-7069@soundintown.com
-DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC03 GP BEO McDona
- ld's R.E.D. Holding 2026 Grande Ballroom 1103880\nAllocated: 8.0h\nNote: [
- BEO setup] DEC03 GP BEO McDonald's R.E.D. Holding 2026 Grande Ballroom \n
- \nSound in Town - Erica Fisher
-LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
- GP Pomeroy Hotel\, Grande Ballroom
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC02 GP BEO PWA Titans Football Di
  nner Dec 2nd\,2026 Grande Ballroom 1079119
 DTSTART;TZID=America/Dawson_Creek:20261203T000000
 DTEND;TZID=America/Dawson_Creek:20261203T004500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-7068@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC02 GP BEO PWA Ti
  tans Football Dinner Dec 2nd\,2026 Grande Ballroom 1079119\nAllocated: 0.8
@@ -1057,11 +1043,25 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
  GP Pomeroy Hotel\, Grande Ballroom
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC03 GP BEO McDonald's R.E.D. Hold
+ ing 2026 Grande Ballroom 1103880
+DTSTART;TZID=America/Dawson_Creek:20261203T000000
+DTEND;TZID=America/Dawson_Creek:20261203T130000
+DTSTAMP:20261206T013950Z
+UID:planning-slot-7069@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC03 GP BEO McDona
+ ld's R.E.D. Holding 2026 Grande Ballroom 1103880\nAllocated: 8.0h\nNote: [
+ BEO setup] DEC03 GP BEO McDonald's R.E.D. Holding 2026 Grande Ballroom \n
+ \nSound in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Grande Ballroom
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC03 GP BEO Native Counselling Ser
  vices Of AB Dec 26 Willow 1175575
 DTSTART;TZID=America/Dawson_Creek:20261203T153000
 DTEND;TZID=America/Dawson_Creek:20261203T161500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-7073@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC03 GP BEO Native
   Counselling Services Of AB Dec 26 Willow 1175575\nAllocated: 0.8h\nNote: 
@@ -1075,7 +1075,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC03 GP BEO McDonald's R.E.D. Hold
  ing 2026 Grande Ballroom 1103880
 DTSTART;TZID=America/Dawson_Creek:20261204T010000
 DTEND;TZID=America/Dawson_Creek:20261204T014500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-7071@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC03 GP BEO McDona
  ld's R.E.D. Holding 2026 Grande Ballroom 1103880\nAllocated: 0.8h\nNote: [
@@ -1089,7 +1089,7 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC04 GP BEO Native Counselling Ser
  vices Of AB Dec 26 Willow 1175575
 DTSTART;TZID=America/Dawson_Creek:20261204T153000
 DTEND;TZID=America/Dawson_Creek:20261204T161500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-7075@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC04 GP BEO Native
   Counselling Services Of AB Dec 26 Willow 1175575\nAllocated: 0.8h\nNote: 
@@ -1099,11 +1099,25 @@ LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a
  GP Pomeroy Hotel\, Willow Room
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC05 GP BEO All Peace Petroleum Ch
+ ristmas Party 2026 Poplar 707699
+DTSTART;TZID=America/Dawson_Creek:20261204T160000
+DTEND;TZID=America/Dawson_Creek:20261205T140000
+DTSTAMP:20261206T013950Z
+UID:planning-slot-7143@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC05 GP BEO All Pe
+ ace Petroleum Christmas Party 2026 Poplar 707699\nAllocated: 15.0h\nNote: 
+ [BEO setup] DEC05 GP BEO All Peace Petroleum Christmas Party 2026 Poplar\n
+ \nSound in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Poplar Room
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC05 GP BEO Hi - Tech Christmas Pa
  rty 2026 Salon Ballroom 707696
 DTSTART;TZID=America/Dawson_Creek:20261204T160000
 DTEND;TZID=America/Dawson_Creek:20261205T140000
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-7076@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC05 GP BEO Hi - T
  ech Christmas Party 2026 Salon Ballroom 707696\nAllocated: 15.0h\nNote: [B
@@ -1115,23 +1129,9 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC05 GP BEO All Peace Petroleum Ch
  ristmas Party 2026 Poplar 707699
-DTSTART;TZID=America/Dawson_Creek:20261204T160000
-DTEND;TZID=America/Dawson_Creek:20261205T140000
-DTSTAMP:20261205T171023Z
-UID:planning-slot-7143@soundintown.com
-DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC05 GP BEO All Pe
- ace Petroleum Christmas Party 2026 Poplar 707699\nAllocated: 15.0h\nNote: 
- [BEO setup] DEC05 GP BEO All Peace Petroleum Christmas Party 2026 Poplar\n
- \nSound in Town - Erica Fisher
-LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
- GP Pomeroy Hotel\, Poplar Room
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC05 GP BEO All Peace Petroleum Ch
- ristmas Party 2026 Poplar 707699
 DTSTART;TZID=America/Dawson_Creek:20261205T230000
 DTEND;TZID=America/Dawson_Creek:20261205T234500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-7145@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC05 GP BEO All Pe
  ace Petroleum Christmas Party 2026 Poplar 707699\nAllocated: 0.8h\nNote: [
@@ -1145,12 +1145,204 @@ SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC05 GP BEO Hi - Tech Christmas Pa
  rty 2026 Salon Ballroom 707696
 DTSTART;TZID=America/Dawson_Creek:20261206T000000
 DTEND;TZID=America/Dawson_Creek:20261206T004500
-DTSTAMP:20261205T171023Z
+DTSTAMP:20261206T013950Z
 UID:planning-slot-7078@soundintown.com
 DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC05 GP BEO Hi - T
  ech Christmas Party 2026 Salon Ballroom 707696\nAllocated: 0.8h\nNote: [BE
  O strike] DEC05 GP BEO Hi - Tech Christmas Party 2026 Salon Ballroom 7\n\n
  Sound in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Salon Ballroom
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC09 GP BEO Government of Alberta 
+ Meeting Salon C 1086088
+DTSTART;TZID=America/Dawson_Creek:20261208T160000
+DTEND;TZID=America/Dawson_Creek:20261209T050000
+DTSTAMP:20261206T013950Z
+UID:planning-slot-7228@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC09 GP BEO Govern
+ ment of Alberta Meeting Salon C 1086088\nAllocated: 13.0h\nNote: [BEO setu
+ p] DEC09 GP BEO Government of Alberta Meeting Salon C 1086088\n\nSound in 
+ Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Salon C
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC09 GP BEO Home Hardware Grande B
+ allroom 2 707843
+DTSTART;TZID=America/Dawson_Creek:20261208T160000
+DTEND;TZID=America/Dawson_Creek:20261209T040000
+DTSTAMP:20261206T013950Z
+UID:planning-slot-7225@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC09 GP BEO Home H
+ ardware Grande Ballroom 2 707843\nAllocated: 12.0h\nNote: [BEO setup] DEC0
+ 9 GP BEO Home Hardware Grande Ballroom 2 707843\n\nSound in Town - Erica F
+ isher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Grande Ballroom 2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC09 GP BEO Home Hardware Grande B
+ allroom 2 707843
+DTSTART;TZID=America/Dawson_Creek:20261209T080000
+DTEND;TZID=America/Dawson_Creek:20261209T084500
+DTSTAMP:20261206T013950Z
+UID:planning-slot-7227@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC09 GP BEO Home H
+ ardware Grande Ballroom 2 707843\nAllocated: 0.8h\nNote: [BEO strike] DEC0
+ 9 GP BEO Home Hardware Grande Ballroom 2 707843\n\nSound in Town - Erica F
+ isher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Grande Ballroom 2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC10 GP BEO MNP LLP - Red Deer Gra
+ nde Ballroom 1 1094008
+DTSTART;TZID=America/Dawson_Creek:20261209T160000
+DTEND;TZID=America/Dawson_Creek:20261210T060000
+DTSTAMP:20261206T013950Z
+UID:planning-slot-7234@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC10 GP BEO MNP LL
+ P - Red Deer Grande Ballroom 1 1094008\nAllocated: 14.0h\nNote: [BEO setup
+ ] DEC10 GP BEO MNP LLP - Red Deer Grande Ballroom 1 1094008\n\nSound in To
+ wn - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Grande Ballroom 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC09 GP BEO Government of Alberta 
+ Meeting Salon C 1086088
+DTSTART;TZID=America/Dawson_Creek:20261209T160000
+DTEND;TZID=America/Dawson_Creek:20261209T164500
+DTSTAMP:20261206T013950Z
+UID:planning-slot-7230@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC09 GP BEO Govern
+ ment of Alberta Meeting Salon C 1086088\nAllocated: 0.8h\nNote: [BEO strik
+ e] DEC09 GP BEO Government of Alberta Meeting Salon C 1086088\n\nSound in 
+ Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Salon C
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC10 GP BEO GC Fibers Poplar 11703
+ 25
+DTSTART;TZID=America/Dawson_Creek:20261209T160000
+DTEND;TZID=America/Dawson_Creek:20261210T050000
+DTSTAMP:20261206T013950Z
+UID:planning-slot-7231@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC10 GP BEO GC Fib
+ ers Poplar 1170325\nAllocated: 13.0h\nNote: [BEO setup] DEC10 GP BEO GC Fi
+ bers Poplar 1170325\n\nSound in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Poplar Room
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC10 GP BEO MNP LLP - Red Deer Gra
+ nde Ballroom 1 1094008
+DTSTART;TZID=America/Dawson_Creek:20261210T123000
+DTEND;TZID=America/Dawson_Creek:20261210T131500
+DTSTAMP:20261206T013950Z
+UID:planning-slot-7236@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC10 GP BEO MNP LL
+ P - Red Deer Grande Ballroom 1 1094008\nAllocated: 0.8h\nNote: [BEO strike
+ ] DEC10 GP BEO MNP LLP - Red Deer Grande Ballroom 1 1094008\n\nSound in To
+ wn - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Grande Ballroom 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC10 GP BEO GC Fibers Poplar 11703
+ 25
+DTSTART;TZID=America/Dawson_Creek:20261210T150000
+DTEND;TZID=America/Dawson_Creek:20261210T154500
+DTSTAMP:20261206T013950Z
+UID:planning-slot-7233@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC10 GP BEO GC Fib
+ ers Poplar 1170325\nAllocated: 0.8h\nNote: [BEO strike] DEC10 GP BEO GC Fi
+ bers Poplar 1170325\n\nSound in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Poplar Room
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC11 GP BEO Hub International Salo
+ n BC 704199
+DTSTART;TZID=America/Dawson_Creek:20261210T160000
+DTEND;TZID=America/Dawson_Creek:20261211T140000
+DTSTAMP:20261206T013950Z
+UID:planning-slot-7237@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC11 GP BEO Hub In
+ ternational Salon BC 704199\nAllocated: 15.0h\nNote: [BEO setup] DEC11 GP 
+ BEO Hub International Salon BC 704199\n\nSound in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Salon BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC12 GP BEO BRANDT TRACTOR Grande 
+ Ballroom 1 709545
+DTSTART;TZID=America/Dawson_Creek:20261211T160000
+DTEND;TZID=America/Dawson_Creek:20261212T143000
+DTSTAMP:20261206T013950Z
+UID:planning-slot-7240@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC12 GP BEO BRANDT
+  TRACTOR Grande Ballroom 1 709545\nAllocated: 15.0h\nNote: [BEO setup] DEC
+ 12 GP BEO BRANDT TRACTOR Grande Ballroom 1 709545\n\nSound in Town - Erica
+  Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Grande Ballroom 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC11 GP BEO Hub International Salo
+ n BC 704199
+DTSTART;TZID=America/Dawson_Creek:20261212T010000
+DTEND;TZID=America/Dawson_Creek:20261212T014500
+DTSTAMP:20261206T013950Z
+UID:planning-slot-7239@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC11 GP BEO Hub In
+ ternational Salon BC 704199\nAllocated: 0.8h\nNote: [BEO strike] DEC11 GP 
+ BEO Hub International Salon BC 704199\n\nSound in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Salon BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC12 GP BEO Ken Sargent Christmas 
+ 2026 Salon Ballroom 387316
+DTSTART;TZID=America/Dawson_Creek:20261212T010000
+DTEND;TZID=America/Dawson_Creek:20261212T144500
+DTSTAMP:20261206T013950Z
+UID:planning-slot-7243@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC12 GP BEO Ken Sa
+ rgent Christmas 2026 Salon Ballroom 387316\nAllocated: 8.0h\nNote: [BEO se
+ tup] DEC12 GP BEO Ken Sargent Christmas 2026 Salon Ballroom 38731\n\nSound
+  in Town - Erica Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Salon Ballroom
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC12 GP BEO BRANDT TRACTOR Grande 
+ Ballroom 1 709545
+DTSTART;TZID=America/Dawson_Creek:20261213T010000
+DTEND;TZID=America/Dawson_Creek:20261213T014500
+DTSTAMP:20261206T013950Z
+UID:planning-slot-7242@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC12 GP BEO BRANDT
+  TRACTOR Grande Ballroom 1 709545\nAllocated: 0.8h\nNote: [BEO strike] DEC
+ 12 GP BEO BRANDT TRACTOR Grande Ballroom 1 709545\n\nSound in Town - Erica
+  Fisher
+LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
+ GP Pomeroy Hotel\, Grande Ballroom 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEO2 - BEO Tech (Set/Strike) - DEC12 GP BEO Ken Sargent Christmas 
+ 2026 Salon Ballroom 387316
+DTSTART;TZID=America/Dawson_Creek:20261213T010000
+DTEND;TZID=America/Dawson_Creek:20261213T014500
+DTSTAMP:20261206T013950Z
+UID:planning-slot-7245@soundintown.com
+DESCRIPTION:Role: BEO2 - BEO Tech (Set/Strike)\nEvent: DEC12 GP BEO Ken Sa
+ rgent Christmas 2026 Salon Ballroom 387316\nAllocated: 0.8h\nNote: [BEO st
+ rike] DEC12 GP BEO Ken Sargent Christmas 2026 Salon Ballroom 38731\n\nSoun
+ d in Town - Erica Fisher
 LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel - Pomeroy Lodging LP o/a 
  GP Pomeroy Hotel\, Salon Ballroom
 END:VEVENT
