@@ -17,7 +17,7 @@ BEGIN:VEVENT
 SUMMARY:AV1 - AV Tech (Senior Level)
 DTSTART;TZID=Asia/Kolkata:20261128T233000
 DTEND;TZID=Asia/Kolkata:20261129T043000
-DTSTAMP:20261206T132536Z
+DTSTAMP:20261206T224627Z
 UID:planning-slot-6968@soundintown.com
 DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nNote: Be on-site at 11AM. 
  Tech live stream funeral service that starts at 1pm and ends 2pmish. At Ch
@@ -29,7 +29,7 @@ SUMMARY:AV1 - AV Tech (Senior Level) - DEC04 FSJ BEO Northern Guides Outfi
  tters Banquet/#14408-1
 DTSTART;TZID=Asia/Kolkata:20261205T053000
 DTEND;TZID=Asia/Kolkata:20261205T103000
-DTSTAMP:20261206T132536Z
+DTSTAMP:20261206T224627Z
 UID:planning-slot-5924@soundintown.com
 DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: DEC04 FSJ BEO North
  ern Guides Outfitters Banquet/#14408-1\nNote: Help Sam Tech the event. Sam
@@ -42,7 +42,7 @@ SUMMARY:SET/STR1 - Setup & Strike Technician - DEC04 FSJ BEO Northern Guid
  es Outfitters Banquet/#14408-1
 DTSTART;TZID=Asia/Kolkata:20261205T203000
 DTEND;TZID=Asia/Kolkata:20261206T003000
-DTSTAMP:20261206T132536Z
+DTSTAMP:20261206T224627Z
 UID:planning-slot-7130@soundintown.com
 DESCRIPTION:Role: SET/STR1 - Setup & Strike Technician\nEvent: DEC04 FSJ B
  EO Northern Guides Outfitters Banquet/#14408-1\nNote: Strike Northern Guid
@@ -54,7 +54,7 @@ BEGIN:VEVENT
 SUMMARY:Transport - DEC09 Hamres Candlelight Christmas Service
 DTSTART;TZID=Asia/Kolkata:20261208T213000
 DTEND;TZID=Asia/Kolkata:20261209T003000
-DTSTAMP:20261206T132536Z
+DTSTAMP:20261206T224627Z
 UID:planning-slot-7165@soundintown.com
 DESCRIPTION:Role: Transport\nEvent: DEC09 Hamres Candlelight Christmas Ser
  vice\nAllocated: 3.0h\nNote: Set up Hamres Candlelight w/Russ\n\nSound in 
@@ -64,7 +64,7 @@ BEGIN:VEVENT
 SUMMARY:CO - Camera Operator - DEC09 Hamres Candlelight Christmas Service
 DTSTART;TZID=Asia/Kolkata:20261210T013000
 DTEND;TZID=Asia/Kolkata:20261210T040000
-DTSTAMP:20261206T132536Z
+DTSTAMP:20261206T224627Z
 UID:planning-slot-7169@soundintown.com
 DESCRIPTION:Role: CO - Camera Operator\nEvent: DEC09 Hamres Candlelight Ch
  ristmas Service\nAllocated: 2.5h\nNote: Tech w/Russ. 1st service starts at
@@ -74,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:CO - Camera Operator - DEC09 Hamres Candlelight Christmas Service
 DTSTART;TZID=Asia/Kolkata:20261210T053000
 DTEND;TZID=Asia/Kolkata:20261210T090000
-DTSTAMP:20261206T132536Z
+DTSTAMP:20261206T224627Z
 UID:planning-slot-7171@soundintown.com
 DESCRIPTION:Role: CO - Camera Operator\nEvent: DEC09 Hamres Candlelight Ch
  ristmas Service\nNote: Tech w/Russ. 2nd service starts at 6PM.\n\nSound in
