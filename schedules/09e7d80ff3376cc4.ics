@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sound in Town//Shift Calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Sound in Town - Journey Jamieson
+X-WR-TIMEZONE:America/Dawson_Creek
+BEGIN:VTIMEZONE
+TZID:America/Dawson_Creek
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:MST
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0700
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:AV1 - AV Tech (Senior Level) - DEC08 Ovintiv Tim Hortons Christmas
+  Photobooth DC
+DTSTART;TZID=America/Dawson_Creek:20261208T180000
+DTEND;TZID=America/Dawson_Creek:20261208T213000
+DTSTAMP:20261207T215029Z
+UID:planning-slot-7253@soundintown.com
+DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: DEC08 Ovintiv Tim H
+ ortons Christmas Photobooth DC\nNote: Arrive at 6PM. Freshen booth up. Eve
+ nt starts at 6:30PM. At Ovintiv Events Ctr.\n\nSound in Town - Journey Jam
+ ieson
+LOCATION:Ovintiv Events Centre
+END:VEVENT
+END:VCALENDAR
