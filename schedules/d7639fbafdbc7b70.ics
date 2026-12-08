@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sound in Town//Shift Calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Sound in Town - Willy Warehouse Labour (Tester)
+X-WR-TIMEZONE:America/Dawson_Creek
+BEGIN:VTIMEZONE
+TZID:America/Dawson_Creek
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:MST
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0700
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:Shift - TEST ZZ WO18 Booth Setup shop test DEC07 (made up)
+DTSTART;TZID=America/Dawson_Creek:20261207T164724
+DTEND;TZID=America/Dawson_Creek:20261207T173224
+DTSTAMP:20261208T105357Z
+UID:planning-slot-7263@soundintown.com
+DESCRIPTION:Role: Shift\nEvent: TEST ZZ WO18 Booth Setup shop test DEC07 (
+ made up)\nAllocated: 0.8h\nNote: ZZ WO18 Booth Setup shop test (test\, del
+ ete me)\n\nSound in Town - Willy Warehouse Labour (Tester)
+END:VEVENT
+END:VCALENDAR
