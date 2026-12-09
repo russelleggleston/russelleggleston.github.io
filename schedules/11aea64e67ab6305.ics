@@ -17,7 +17,7 @@ BEGIN:VEVENT
 SUMMARY:SET/STR4 - Event Helper - OCT20 NRM Town Hall at Ramada
 DTSTART;TZID=America/Dawson_Creek:20261020T170000
 DTEND;TZID=America/Dawson_Creek:20261020T220000
-DTSTAMP:20261208T233037Z
+DTSTAMP:20261209T111332Z
 UID:planning-slot-6571@soundintown.com
 DESCRIPTION:Role: SET/STR4 - Event Helper\nEvent: OCT20 NRM Town Hall at R
  amada\n\nSound in Town - Keegan Lynch
@@ -27,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:SET/STR4 - Event Helper - NOV19 NLC Fashion Show
 DTSTART;TZID=America/Dawson_Creek:20261119T090000
 DTEND;TZID=America/Dawson_Creek:20261119T150000
-DTSTAMP:20261208T233037Z
+DTSTAMP:20261209T111332Z
 UID:planning-slot-6814@soundintown.com
 DESCRIPTION:Role: SET/STR4 - Event Helper\nEvent: NOV19 NLC Fashion Show\n
  Allocated: 6.0h\nNote: Meet Sam at the Spa at 9AM. Help Sam setup at NLC. 
@@ -39,7 +39,7 @@ BEGIN:VEVENT
 SUMMARY:SET/STR4 - Event Helper - NOV19 NLC Fashion Show
 DTSTART;TZID=America/Dawson_Creek:20261119T200000
 DTEND;TZID=America/Dawson_Creek:20261119T230000
-DTSTAMP:20261208T233037Z
+DTSTAMP:20261209T111332Z
 UID:planning-slot-6815@soundintown.com
 DESCRIPTION:Role: SET/STR4 - Event Helper\nEvent: NOV19 NLC Fashion Show\n
  Allocated: 3.0h\nNote: Help Sam strike/load out. \n\nSound in Town - Keega
@@ -52,7 +52,7 @@ SUMMARY:SET/STR1 - Setup & Strike Technician - NOV27 Treaty 8 Christmas Pa
  rty Band Production
 DTSTART;TZID=America/Dawson_Creek:20261126T153000
 DTEND;TZID=America/Dawson_Creek:20261126T190000
-DTSTAMP:20261208T233037Z
+DTSTAMP:20261209T111332Z
 UID:planning-slot-6971@soundintown.com
 DESCRIPTION:Role: SET/STR1 - Setup & Strike Technician\nEvent: NOV27 Treat
  y 8 Christmas Party Band Production\nAllocated: 3.5h\nNote: Hi Keegan- i j
@@ -65,7 +65,7 @@ SUMMARY:AV1 - AV Tech (Senior Level) - DEC04 - Guns For Hire Band Producti
  on (Shell Party)
 DTSTART;TZID=America/Dawson_Creek:20261204T090000
 DTEND;TZID=America/Dawson_Creek:20261204T140000
-DTSTAMP:20261208T233037Z
+DTSTAMP:20261209T111332Z
 UID:planning-slot-7210@soundintown.com
 DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: DEC04 - Guns For Hi
  re Band Production (Shell Party)\n\nSound in Town - Keegan Lynch
@@ -76,7 +76,7 @@ SUMMARY:SET/STR1 - Setup & Strike Technician - DEC04 FSJ BEO Northern Guid
  es Outfitters Banquet/#14408-1
 DTSTART;TZID=America/Dawson_Creek:20261205T010000
 DTEND;TZID=America/Dawson_Creek:20261205T040000
-DTSTAMP:20261208T233037Z
+DTSTAMP:20261209T111332Z
 UID:planning-slot-7134@soundintown.com
 DESCRIPTION:Role: SET/STR1 - Setup & Strike Technician\nEvent: DEC04 FSJ B
  EO Northern Guides Outfitters Banquet/#14408-1\nAllocated: 3.0h\nNote: Sta
@@ -91,7 +91,7 @@ SUMMARY:SET/STR4 - Event Helper - DEC11 Ian Bernard Pratt 2PM Funeral Serv
  ice
 DTSTART;TZID=America/Dawson_Creek:20261211T093000
 DTEND;TZID=America/Dawson_Creek:20261211T120000
-DTSTAMP:20261208T233037Z
+DTSTAMP:20261209T111332Z
 UID:planning-slot-7269@soundintown.com
 DESCRIPTION:Role: SET/STR4 - Event Helper\nEvent: DEC11 Ian Bernard Pratt 
  2PM Funeral Service\nAllocated: 2.5h\n\nSound in Town - Keegan Lynch
@@ -101,7 +101,7 @@ BEGIN:VEVENT
 SUMMARY:SET/STR4 - Event Helper
 DTSTART;TZID=America/Dawson_Creek:20261211T170000
 DTEND;TZID=America/Dawson_Creek:20261211T210000
-DTSTAMP:20261208T233037Z
+DTSTAMP:20261209T111332Z
 UID:planning-slot-7271@soundintown.com
 DESCRIPTION:Role: SET/STR4 - Event Helper\nAllocated: 4.0h\n\nSound in Tow
  n - Keegan Lynch
@@ -111,7 +111,7 @@ SUMMARY:SET/STR4 - Event Helper - DEC12 Resolve Christmas with Montney Cou
  lees @Pomeroy
 DTSTART;TZID=America/Dawson_Creek:20261213T110000
 DTEND;TZID=America/Dawson_Creek:20261213T170000
-DTSTAMP:20261208T233037Z
+DTSTAMP:20261209T111332Z
 UID:planning-slot-7268@soundintown.com
 DESCRIPTION:Role: SET/STR4 - Event Helper\nEvent: DEC12 Resolve Christmas 
  with Montney Coulees @Pomeroy\nAllocated: 6.0h\n\nSound in Town - Keegan L
@@ -123,7 +123,7 @@ BEGIN:VEVENT
 SUMMARY:WH4 - Warehouse Helper - AUG20-22 Fred Fest 2027
 DTSTART;TZID=America/Dawson_Creek:20270824T090000
 DTEND;TZID=America/Dawson_Creek:20270824T170000
-DTSTAMP:20261208T233037Z
+DTSTAMP:20261209T111332Z
 UID:planning-slot-6355@soundintown.com
 DESCRIPTION:Role: WH4 - Warehouse Helper\nEvent: AUG20-22 Fred Fest 2027\n
  \nSound in Town - Keegan Lynch
