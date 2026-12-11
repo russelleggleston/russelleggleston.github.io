@@ -18,7 +18,7 @@ SUMMARY:AV1 - AV Tech (Senior Level) - DEC08 Ovintiv Tim Hortons Christmas
   Photobooth DC
 DTSTART;TZID=America/Dawson_Creek:20261208T180000
 DTEND;TZID=America/Dawson_Creek:20261208T213000
-DTSTAMP:20261210T193743Z
+DTSTAMP:20261211T101211Z
 UID:planning-slot-7253@soundintown.com
 DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: DEC08 Ovintiv Tim H
  ortons Christmas Photobooth DC\nNote: Arrive at 6PM. Freshen booth up. Eve
@@ -29,14 +29,14 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AV1 - AV Tech (Senior Level) - DEC11 Ovintiv Birchcliff Energy Chr
  istmas Photobooth DC
-DTSTART;TZID=America/Dawson_Creek:20261211T180000
+DTSTART;TZID=America/Dawson_Creek:20261211T163000
 DTEND;TZID=America/Dawson_Creek:20261211T213000
-DTSTAMP:20261210T193743Z
+DTSTAMP:20261211T101211Z
 UID:planning-slot-7278@soundintown.com
 DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: DEC11 Ovintiv Birch
- cliff Energy Christmas Photobooth DC\nNote: Arrive at 6PM. Freshen booth u
- p. Event starts at 6:30PM. At Ovintiv Events Ctr.\n\nSound in Town - Journ
- ey Jamieson
+ cliff Energy Christmas Photobooth DC\nAllocated: 5.0h\nNote: Arrive at 4:3
+ 0PM. Freshen booth up. Event starts at 5PM. At Ovintiv Events Ctr.\n\nSoun
+ d in Town - Journey Jamieson
 LOCATION:Ovintiv Events Centre
 END:VEVENT
 END:VCALENDAR
