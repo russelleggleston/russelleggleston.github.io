@@ -17,7 +17,7 @@ BEGIN:VEVENT
 SUMMARY:SET/STR4 - Event Helper - OCT20 NRM Town Hall at Ramada
 DTSTART;TZID=America/Dawson_Creek:20261020T170000
 DTEND;TZID=America/Dawson_Creek:20261020T220000
-DTSTAMP:20261211T101212Z
+DTSTAMP:20261212T055055Z
 UID:planning-slot-6571@soundintown.com
 DESCRIPTION:Role: SET/STR4 - Event Helper\nEvent: OCT20 NRM Town Hall at R
  amada\n\nSound in Town - Keegan Lynch
@@ -27,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:SET/STR4 - Event Helper - NOV19 NLC Fashion Show
 DTSTART;TZID=America/Dawson_Creek:20261119T090000
 DTEND;TZID=America/Dawson_Creek:20261119T150000
-DTSTAMP:20261211T101212Z
+DTSTAMP:20261212T055055Z
 UID:planning-slot-6814@soundintown.com
 DESCRIPTION:Role: SET/STR4 - Event Helper\nEvent: NOV19 NLC Fashion Show\n
  Allocated: 6.0h\nNote: Meet Sam at the Spa at 9AM. Help Sam setup at NLC. 
@@ -39,7 +39,7 @@ BEGIN:VEVENT
 SUMMARY:SET/STR4 - Event Helper - NOV19 NLC Fashion Show
 DTSTART;TZID=America/Dawson_Creek:20261119T200000
 DTEND;TZID=America/Dawson_Creek:20261119T230000
-DTSTAMP:20261211T101212Z
+DTSTAMP:20261212T055055Z
 UID:planning-slot-6815@soundintown.com
 DESCRIPTION:Role: SET/STR4 - Event Helper\nEvent: NOV19 NLC Fashion Show\n
  Allocated: 3.0h\nNote: Help Sam strike/load out. \n\nSound in Town - Keega
@@ -52,7 +52,7 @@ SUMMARY:SET/STR1 - Setup & Strike Technician - NOV27 Treaty 8 Christmas Pa
  rty Band Production
 DTSTART;TZID=America/Dawson_Creek:20261126T153000
 DTEND;TZID=America/Dawson_Creek:20261126T190000
-DTSTAMP:20261211T101212Z
+DTSTAMP:20261212T055055Z
 UID:planning-slot-6971@soundintown.com
 DESCRIPTION:Role: SET/STR1 - Setup & Strike Technician\nEvent: NOV27 Treat
  y 8 Christmas Party Band Production\nAllocated: 3.5h\nNote: Hi Keegan- i j
@@ -65,7 +65,7 @@ SUMMARY:AV1 - AV Tech (Senior Level) - DEC04 - Guns For Hire Band Producti
  on (Shell Party)
 DTSTART;TZID=America/Dawson_Creek:20261204T090000
 DTEND;TZID=America/Dawson_Creek:20261204T140000
-DTSTAMP:20261211T101212Z
+DTSTAMP:20261212T055055Z
 UID:planning-slot-7210@soundintown.com
 DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: DEC04 - Guns For Hi
  re Band Production (Shell Party)\n\nSound in Town - Keegan Lynch
@@ -76,7 +76,7 @@ SUMMARY:SET/STR1 - Setup & Strike Technician - DEC04 FSJ BEO Northern Guid
  es Outfitters Banquet/#14408-1
 DTSTART;TZID=America/Dawson_Creek:20261205T010000
 DTEND;TZID=America/Dawson_Creek:20261205T040000
-DTSTAMP:20261211T101212Z
+DTSTAMP:20261212T055055Z
 UID:planning-slot-7134@soundintown.com
 DESCRIPTION:Role: SET/STR1 - Setup & Strike Technician\nEvent: DEC04 FSJ B
  EO Northern Guides Outfitters Banquet/#14408-1\nAllocated: 3.0h\nNote: Sta
@@ -91,7 +91,7 @@ SUMMARY:SET/STR4 - Event Helper - DEC09-11 Robert Ogilvie Elementary Chris
  tmas Concert
 DTSTART;TZID=America/Dawson_Creek:20261210T184500
 DTEND;TZID=America/Dawson_Creek:20261210T214500
-DTSTAMP:20261211T101212Z
+DTSTAMP:20261212T055055Z
 UID:planning-slot-7290@soundintown.com
 DESCRIPTION:Role: SET/STR4 - Event Helper\nEvent: DEC09-11 Robert Ogilvie 
  Elementary Christmas Concert\nAllocated: 3.0h\nNote: Strike/return rentals
@@ -103,7 +103,7 @@ SUMMARY:SET/STR4 - Event Helper - DEC11 Ian Bernard Pratt 2PM Funeral Serv
  ice
 DTSTART;TZID=America/Dawson_Creek:20261211T100000
 DTEND;TZID=America/Dawson_Creek:20261211T123000
-DTSTAMP:20261211T101212Z
+DTSTAMP:20261212T055055Z
 UID:planning-slot-7269@soundintown.com
 DESCRIPTION:Role: SET/STR4 - Event Helper\nEvent: DEC11 Ian Bernard Pratt 
  2PM Funeral Service\nAllocated: 2.5h\n\nSound in Town - Keegan Lynch
@@ -113,17 +113,58 @@ BEGIN:VEVENT
 SUMMARY:SET/STR4 - Event Helper
 DTSTART;TZID=America/Dawson_Creek:20261211T170000
 DTEND;TZID=America/Dawson_Creek:20261211T210000
-DTSTAMP:20261211T101212Z
+DTSTAMP:20261212T055055Z
 UID:planning-slot-7271@soundintown.com
 DESCRIPTION:Role: SET/STR4 - Event Helper\nAllocated: 4.0h\n\nSound in Tow
  n - Keegan Lynch
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SET/STR1 - Setup & Strike Technician - DEC11 FSJ BEO LaPrairie Cra
+ ne Xmas Party 15182 (DIY DJ)
+DTSTART;TZID=America/Dawson_Creek:20261212T093000
+DTEND;TZID=America/Dawson_Creek:20261212T100000
+DTSTAMP:20261212T055055Z
+UID:planning-slot-7330@soundintown.com
+DESCRIPTION:Role: SET/STR1 - Setup & Strike Technician\nEvent: DEC11 FSJ B
+ EO LaPrairie Crane Xmas Party 15182 (DIY DJ)\nNote: Keegan\, PRIORITY -- p
+ lease strike and deprep this job in Tim room Pomeroy (DIY DJ & Karaoke). T
+ his room needs to be empty of our gear by Saturday morning. \n\nSound in T
+ own - Keegan Lynch
+LOCATION:Pomeroy Hotel Fort St. John - Pomeroy Hotel Fort St. John\, Tim R
+ oom
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SET/STR4 - Event Helper - DEC11 Ian Bernard Pratt 2PM Funeral Serv
+ ice
+DTSTART;TZID=America/Dawson_Creek:20261212T093000
+DTEND;TZID=America/Dawson_Creek:20261212T133000
+DTSTAMP:20261212T055055Z
+UID:planning-slot-7270@soundintown.com
+DESCRIPTION:Role: SET/STR4 - Event Helper\nEvent: DEC11 Ian Bernard Pratt 
+ 2PM Funeral Service\nAllocated: 4.0h\nNote: Deprep DEC11 Ian Bernard Pratt
+  Funeral and help with other jobs as needed. \n\nSound in Town - Keegan Ly
+ nch
+LOCATION:Taylor Community Hall
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AV1 - AV Tech (Senior Level) - DEC12 Fort Motors Christmas Party w
+ Photobooth and Logo
+DTSTART;TZID=America/Dawson_Creek:20261212T133000
+DTEND;TZID=America/Dawson_Creek:20261212T160059
+DTSTAMP:20261212T055055Z
+UID:planning-slot-7328@soundintown.com
+DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: DEC12 Fort Motors C
+ hristmas Party wPhotobooth and Logo\nAllocated: 2.5h\nNote: Set up photobo
+ oth and P&D with Rip. (earliest access noon). See photos from last year fo
+ r reference.\n\nSound in Town - Keegan Lynch
+LOCATION:Fort Motors Ltd\, FSJ
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SET/STR4 - Event Helper - DEC12 Resolve Christmas with Montney Cou
  lees @Pomeroy
 DTSTART;TZID=America/Dawson_Creek:20261213T110000
 DTEND;TZID=America/Dawson_Creek:20261213T170000
-DTSTAMP:20261211T101212Z
+DTSTAMP:20261212T055055Z
 UID:planning-slot-7268@soundintown.com
 DESCRIPTION:Role: SET/STR4 - Event Helper\nEvent: DEC12 Resolve Christmas 
  with Montney Coulees @Pomeroy\nAllocated: 6.0h\n\nSound in Town - Keegan L
@@ -135,7 +176,7 @@ BEGIN:VEVENT
 SUMMARY:WH4 - Warehouse Helper - AUG20-22 Fred Fest 2027
 DTSTART;TZID=America/Dawson_Creek:20270824T090000
 DTEND;TZID=America/Dawson_Creek:20270824T170000
-DTSTAMP:20261211T101212Z
+DTSTAMP:20261212T055055Z
 UID:planning-slot-6355@soundintown.com
 DESCRIPTION:Role: WH4 - Warehouse Helper\nEvent: AUG20-22 Fred Fest 2027\n
  \nSound in Town - Keegan Lynch

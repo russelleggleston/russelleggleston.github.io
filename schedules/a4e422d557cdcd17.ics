@@ -17,7 +17,7 @@ BEGIN:VEVENT
 SUMMARY:AV1 - AV Tech (Senior Level)
 DTSTART;TZID=Asia/Kolkata:20261128T233000
 DTEND;TZID=Asia/Kolkata:20261129T043000
-DTSTAMP:20261211T101214Z
+DTSTAMP:20261212T055057Z
 UID:planning-slot-6968@soundintown.com
 DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nNote: Be on-site at 11AM. 
  Tech live stream funeral service that starts at 1pm and ends 2pmish. At Ch
@@ -29,7 +29,7 @@ SUMMARY:AV1 - AV Tech (Senior Level) - DEC04 FSJ BEO Northern Guides Outfi
  tters Banquet/#14408-1
 DTSTART;TZID=Asia/Kolkata:20261205T053000
 DTEND;TZID=Asia/Kolkata:20261205T103000
-DTSTAMP:20261211T101214Z
+DTSTAMP:20261212T055057Z
 UID:planning-slot-5924@soundintown.com
 DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: DEC04 FSJ BEO North
  ern Guides Outfitters Banquet/#14408-1\nNote: Help Sam Tech the event. Sam
@@ -42,7 +42,7 @@ SUMMARY:SET/STR1 - Setup & Strike Technician - DEC04 FSJ BEO Northern Guid
  es Outfitters Banquet/#14408-1
 DTSTART;TZID=Asia/Kolkata:20261205T203000
 DTEND;TZID=Asia/Kolkata:20261206T003000
-DTSTAMP:20261211T101214Z
+DTSTAMP:20261212T055057Z
 UID:planning-slot-7130@soundintown.com
 DESCRIPTION:Role: SET/STR1 - Setup & Strike Technician\nEvent: DEC04 FSJ B
  EO Northern Guides Outfitters Banquet/#14408-1\nNote: Strike Northern Guid
@@ -54,7 +54,7 @@ BEGIN:VEVENT
 SUMMARY:Transport - DEC09 Hamres Candlelight Christmas Service
 DTSTART;TZID=Asia/Kolkata:20261208T213000
 DTEND;TZID=Asia/Kolkata:20261209T003000
-DTSTAMP:20261211T101214Z
+DTSTAMP:20261212T055057Z
 UID:planning-slot-7165@soundintown.com
 DESCRIPTION:Role: Transport\nEvent: DEC09 Hamres Candlelight Christmas Ser
  vice\nAllocated: 3.0h\nNote: Set up Hamres Candlelight w/Russ\n\nSound in 
@@ -64,7 +64,7 @@ BEGIN:VEVENT
 SUMMARY:CO - Camera Operator - DEC09 Hamres Candlelight Christmas Service
 DTSTART;TZID=Asia/Kolkata:20261210T013000
 DTEND;TZID=Asia/Kolkata:20261210T040000
-DTSTAMP:20261211T101214Z
+DTSTAMP:20261212T055057Z
 UID:planning-slot-7169@soundintown.com
 DESCRIPTION:Role: CO - Camera Operator\nEvent: DEC09 Hamres Candlelight Ch
  ristmas Service\nAllocated: 2.5h\nNote: Tech w/Russ. 1st service starts at
@@ -74,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:CO - Camera Operator - DEC09 Hamres Candlelight Christmas Service
 DTSTART;TZID=Asia/Kolkata:20261210T053000
 DTEND;TZID=Asia/Kolkata:20261210T090000
-DTSTAMP:20261211T101214Z
+DTSTAMP:20261212T055057Z
 UID:planning-slot-7171@soundintown.com
 DESCRIPTION:Role: CO - Camera Operator\nEvent: DEC09 Hamres Candlelight Ch
  ristmas Service\nNote: Tech w/Russ. 2nd service starts at 6PM.\n\nSound in
@@ -84,7 +84,7 @@ BEGIN:VEVENT
 SUMMARY:Shift
 DTSTART;TZID=Asia/Kolkata:20261210T213000
 DTEND;TZID=Asia/Kolkata:20261211T063000
-DTSTAMP:20261211T101214Z
+DTSTAMP:20261212T055057Z
 UID:planning-slot-7264@soundintown.com
 DESCRIPTION:Role: Shift\nAllocated: 7.0h\n\nSound in Town - Mathew George 
 END:VEVENT
@@ -92,7 +92,7 @@ BEGIN:VEVENT
 SUMMARY:WH2 - Warehouse Junior Tech - DEC07-10 Clearview Christmas Concert
 DTSTART;TZID=Asia/Kolkata:20261211T043000
 DTEND;TZID=Asia/Kolkata:20261211T053000
-DTSTAMP:20261211T101214Z
+DTSTAMP:20261212T055057Z
 UID:planning-slot-7223@soundintown.com
 DESCRIPTION:Role: WH2 - Warehouse Junior Tech\nEvent: DEC07-10 Clearview C
  hristmas Concert\nNote: Receive - client returning around 4PM at Pomeroy H
@@ -104,7 +104,7 @@ SUMMARY:AV1 - AV Tech (Senior Level) - DEC10 FSJ BEO Peaceland Oilfield Ch
  ristmas Party (CUSTOM) 14938-1
 DTSTART;TZID=Asia/Kolkata:20261211T050000
 DTEND;TZID=Asia/Kolkata:20261211T060000
-DTSTAMP:20261211T101214Z
+DTSTAMP:20261212T055057Z
 UID:planning-slot-7258@soundintown.com
 DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: DEC10 FSJ BEO Peace
  land Oilfield Christmas Party (CUSTOM) 14938-1\nAllocated: 1.0h\nNote: Che
@@ -118,7 +118,7 @@ SUMMARY:AV1 - AV Tech (Senior Level) - DEC11 Enbridge Christmas Party Phot
  obooth/Uplighting @Legion FSJ
 DTSTART;TZID=Asia/Kolkata:20261211T213000
 DTEND;TZID=Asia/Kolkata:20261212T000059
-DTSTAMP:20261211T101214Z
+DTSTAMP:20261212T055057Z
 UID:planning-slot-7298@soundintown.com
 DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: DEC11 Enbridge Chri
  stmas Party Photobooth/Uplighting @Legion FSJ\nAllocated: 2.5h\nNote: Set 
@@ -132,7 +132,7 @@ SUMMARY:SET/STR1 - Setup & Strike Technician - DEC10 FSJ BEO Peaceland Oil
  field Christmas Party (CUSTOM) 14938-1
 DTSTART;TZID=Asia/Kolkata:20261211T213000
 DTEND;TZID=Asia/Kolkata:20261211T223000
-DTSTAMP:20261211T101214Z
+DTSTAMP:20261212T055057Z
 UID:planning-slot-7297@soundintown.com
 DESCRIPTION:Role: SET/STR1 - Setup & Strike Technician\nEvent: DEC10 FSJ B
  EO Peaceland Oilfield Christmas Party (CUSTOM) 14938-1\nNote: Strike & Dep
@@ -145,7 +145,7 @@ BEGIN:VEVENT
 SUMMARY:Shift
 DTSTART;TZID=Asia/Kolkata:20261211T223000
 DTEND;TZID=Asia/Kolkata:20261212T063000
-DTSTAMP:20261211T101214Z
+DTSTAMP:20261212T055057Z
 UID:planning-slot-7265@soundintown.com
 DESCRIPTION:Role: Shift\nAllocated: 1.5h\n\nSound in Town - Mathew George 
 END:VEVENT
@@ -154,7 +154,7 @@ SUMMARY:Transport - DEC12 Peace Country Rentals Photobooth @FSJ Curling Ri
  nk
 DTSTART;TZID=Asia/Kolkata:20261212T000000
 DTEND;TZID=Asia/Kolkata:20261212T010000
-DTSTAMP:20261211T101214Z
+DTSTAMP:20261212T055057Z
 UID:planning-slot-7305@soundintown.com
 DESCRIPTION:Role: Transport\nEvent: DEC12 Peace Country Rentals Photobooth
   @FSJ Curling Rink\nNote: Sometime on Friday\, setup a photo both at the F
@@ -167,7 +167,7 @@ SUMMARY:AV1 - AV Tech (Senior Level) - DEC11 FSJ BEO LaPrairie Crane Xmas
  Party 15182 (DIY DJ)
 DTSTART;TZID=Asia/Kolkata:20261212T050000
 DTEND;TZID=Asia/Kolkata:20261212T060000
-DTSTAMP:20261211T101214Z
+DTSTAMP:20261212T055057Z
 UID:planning-slot-7288@soundintown.com
 DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: DEC11 FSJ BEO LaPra
  irie Crane Xmas Party 15182 (DIY DJ)\nNote: \ncheck in on TIM ROOM at Pome
@@ -181,7 +181,7 @@ SUMMARY:AV1 - AV Tech (Senior Level) - DEC12 Resolve Christmas with Montne
  y Coulees @Pomeroy
 DTSTART;TZID=Asia/Kolkata:20261212T203000
 DTEND;TZID=Asia/Kolkata:20261213T053000
-DTSTAMP:20261211T101214Z
+DTSTAMP:20261212T055057Z
 UID:planning-slot-6863@soundintown.com
 DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: DEC12 Resolve Chris
  tmas with Montney Coulees @Pomeroy\n\nSound in Town - Mathew George 
