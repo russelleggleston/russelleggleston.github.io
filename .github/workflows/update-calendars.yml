@@ -239,7 +239,7 @@ jobs:
                   f.write("<html><head><title>Sound in Town - Shift Calendars</title></head>\n")
                   f.write("<body><h1>Shift Calendar Feeds</h1>\n")
                   f.write("<p>Subscribe to your personal shift calendar by adding the URL to your calendar app.</p>\n")
-                  f.write("<p>Calendars refresh every 30 minutes.</p>\n")
+                  f.write("<p>Calendars refresh about twice a day.</p>\n")
                   f.write("</body></html>\n")
 
               print(f"\nGenerated {generated} .ics files")
