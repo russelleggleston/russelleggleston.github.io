@@ -17,7 +17,7 @@ BEGIN:VEVENT
 SUMMARY:SET/STR4 - Event Helper
 DTSTART;TZID=America/Dawson_Creek:20261020T130000
 DTEND;TZID=America/Dawson_Creek:20261020T210000
-DTSTAMP:20261217T203250Z
+DTSTAMP:20261218T051550Z
 UID:planning-slot-6460@soundintown.com
 DESCRIPTION:Role: SET/STR4 - Event Helper\nAllocated: 8.0h\n\nSound in Tow
  n - Judah Kay
@@ -26,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:SET/STR4 - Event Helper
 DTSTART;TZID=America/Dawson_Creek:20261021T170000
 DTEND;TZID=America/Dawson_Creek:20261021T210000
-DTSTAMP:20261217T203250Z
+DTSTAMP:20261218T051550Z
 UID:planning-slot-6479@soundintown.com
 DESCRIPTION:Role: SET/STR4 - Event Helper\nNote: I'm not sure on the times
   yet for thisone.\n\nSound in Town - Judah Kay
@@ -36,7 +36,7 @@ SUMMARY:SET/STR1 - Setup & Strike Technician - OCT28-29 Collaborative Stew
  ardship Forum Meeting
 DTSTART;TZID=America/Dawson_Creek:20261029T163000
 DTEND;TZID=America/Dawson_Creek:20261029T200000
-DTSTAMP:20261217T203250Z
+DTSTAMP:20261218T051550Z
 UID:planning-slot-6643@soundintown.com
 DESCRIPTION:Role: SET/STR1 - Setup & Strike Technician\nEvent: OCT28-29 Co
  llaborative Stewardship Forum Meeting\nNote: @ Ramada Northern Grand Hotel
@@ -50,7 +50,7 @@ SUMMARY:SET/STR4 - Event Helper - NOV07 - FSJ Hospital Foundation Gala 202
  6
 DTSTART;TZID=America/Dawson_Creek:20261103T080000
 DTEND;TZID=America/Dawson_Creek:20261103T160000
-DTSTAMP:20261217T203250Z
+DTSTAMP:20261218T051550Z
 UID:planning-slot-6498@soundintown.com
 DESCRIPTION:Role: SET/STR4 - Event Helper\nEvent: NOV07 - FSJ Hospital Fou
  ndation Gala 2026\n\nSound in Town - Judah Kay
@@ -62,7 +62,7 @@ SUMMARY:PB2 - Photobooth Setup / Strike Tech - DEC11 Enbridge Christmas Pa
  rty Photobooth/Uplighting @Legion FSJ
 DTSTART;TZID=America/Dawson_Creek:20261211T163000
 DTEND;TZID=America/Dawson_Creek:20261212T000000
-DTSTAMP:20261217T203250Z
+DTSTAMP:20261218T051550Z
 UID:planning-slot-7198@soundintown.com
 DESCRIPTION:Role: PB2 - Photobooth Setup / Strike Tech\nEvent: DEC11 Enbri
  dge Christmas Party Photobooth/Uplighting @Legion FSJ\nAllocated: 7.5h\nNo
