@@ -17,7 +17,7 @@ BEGIN:VEVENT
 SUMMARY:V1 - Video Engineer - OCT29 - PRRD Board Meeting - DC
 DTSTART;TZID=America/Dawson_Creek:20261029T090000
 DTEND;TZID=America/Dawson_Creek:20261029T170000
-DTSTAMP:20261219T194905Z
+DTSTAMP:20261219T225931Z
 UID:planning-slot-2357@soundintown.com
 DESCRIPTION:Role: V1 - Video Engineer\nEvent: OCT29 - PRRD Board Meeting -
   DC\nAllocated: 8.0h\nNote: EVENT: OCT29 - PRRD Board Meeting - DC\nMEETIN
@@ -29,7 +29,7 @@ BEGIN:VEVENT
 SUMMARY:V1 - Video Engineer - NOV05 PRRD - EADC/RBAC - DC
 DTSTART;TZID=America/Dawson_Creek:20261105T090000
 DTEND;TZID=America/Dawson_Creek:20261105T170000
-DTSTAMP:20261219T194905Z
+DTSTAMP:20261219T225931Z
 UID:planning-slot-2363@soundintown.com
 DESCRIPTION:Role: V1 - Video Engineer\nEvent: NOV05 PRRD - EADC/RBAC - DC
  \nAllocated: 8.0h\nNote: EVENT: NOV05 PRRD - EADC/RBAC - DC\nhttps://www.s
@@ -41,7 +41,7 @@ BEGIN:VEVENT
 SUMMARY:V1 - Video Engineer - NOV12 - PRRD Board Meeting - DC
 DTSTART;TZID=America/Dawson_Creek:20261112T090000
 DTEND;TZID=America/Dawson_Creek:20261112T170000
-DTSTAMP:20261219T194905Z
+DTSTAMP:20261219T225931Z
 UID:planning-slot-2366@soundintown.com
 DESCRIPTION:Role: V1 - Video Engineer\nEvent: NOV12 - PRRD Board Meeting -
   DC\nAllocated: 8.0h\nNote: EVENT: NOV12 - PRRD Board Meeting - DC\nMEETIN
@@ -54,7 +54,7 @@ SUMMARY:BEO1 - BEO Tech (Check-in) - NOV13 FSJ BEO Golden Base Christmas P
  arty Scotty Pomeroy Ballroom 15165-1
 DTSTART;TZID=America/Dawson_Creek:20261113T164500
 DTEND;TZID=America/Dawson_Creek:20261113T173000
-DTSTAMP:20261219T194905Z
+DTSTAMP:20261219T225931Z
 UID:planning-slot-6802@soundintown.com
 DESCRIPTION:Role: BEO1 - BEO Tech (Check-in)\nEvent: NOV13 FSJ BEO Golden 
  Base Christmas Party Scotty Pomeroy Ballroom 15165-1\nAllocated: 0.8h\nNot
@@ -68,7 +68,7 @@ SUMMARY:BEO1 - BEO Tech (Check-in) - NOV19 FSJ BEO Sur Logistics Coord Mee
  ting Sterling Pomeroy Ballroom 15205-1
 DTSTART;TZID=America/Dawson_Creek:20261119T084500
 DTEND;TZID=America/Dawson_Creek:20261119T093000
-DTSTAMP:20261219T194905Z
+DTSTAMP:20261219T225931Z
 UID:planning-slot-6794@soundintown.com
 DESCRIPTION:Role: BEO1 - BEO Tech (Check-in)\nEvent: NOV19 FSJ BEO Sur Log
  istics Coord Meeting Sterling Pomeroy Ballroom 15205-1\nAllocated: 0.8h\nN
@@ -81,7 +81,7 @@ BEGIN:VEVENT
 SUMMARY:V1 - Video Engineer - NOV26 - PRRD Board Meeting - DC
 DTSTART;TZID=America/Dawson_Creek:20261126T090000
 DTEND;TZID=America/Dawson_Creek:20261126T170000
-DTSTAMP:20261219T194905Z
+DTSTAMP:20261219T225931Z
 UID:planning-slot-2369@soundintown.com
 DESCRIPTION:Role: V1 - Video Engineer\nEvent: NOV26 - PRRD Board Meeting -
   DC\nAllocated: 8.0h\nNote: EVENT: NOV26 - PRRD Board Meeting - DC\nMEETIN
@@ -94,7 +94,7 @@ SUMMARY:BEO1 - BEO Tech (Check-in) - NOV27 FSJ BEO Houle Meeting Kenny Pom
  eroy Ballroom 15228-1
 DTSTART;TZID=America/Dawson_Creek:20261127T104500
 DTEND;TZID=America/Dawson_Creek:20261127T113000
-DTSTAMP:20261219T194905Z
+DTSTAMP:20261219T225931Z
 UID:planning-slot-7057@soundintown.com
 DESCRIPTION:Role: BEO1 - BEO Tech (Check-in)\nEvent: NOV27 FSJ BEO Houle M
  eeting Kenny Pomeroy Ballroom 15228-1\nAllocated: 0.8h\nNote: [BEO on_site
@@ -108,7 +108,7 @@ SUMMARY:BEO1 - BEO Tech (Check-in) - NOV30 FSJ BEO Meeting Boardroom 15229
  -1
 DTSTART;TZID=America/Dawson_Creek:20261130T081500
 DTEND;TZID=America/Dawson_Creek:20261130T090000
-DTSTAMP:20261219T194905Z
+DTSTAMP:20261219T225931Z
 UID:planning-slot-7054@soundintown.com
 DESCRIPTION:Role: BEO1 - BEO Tech (Check-in)\nEvent: NOV30 FSJ BEO Meeting
   Boardroom 15229-1\nAllocated: 0.8h\nNote: [BEO on_site] NOV30 FSJ BEO Mee
@@ -121,7 +121,7 @@ SUMMARY:BEO1 - BEO Tech (Check-in) - DEC02 FSJ BEO Petrogas Safety Meeting
   Scotty Pomeroy Ballroom 15223-1
 DTSTART;TZID=America/Dawson_Creek:20261202T144500
 DTEND;TZID=America/Dawson_Creek:20261202T153000
-DTSTAMP:20261219T194905Z
+DTSTAMP:20261219T225931Z
 UID:planning-slot-7154@soundintown.com
 DESCRIPTION:Role: BEO1 - BEO Tech (Check-in)\nEvent: DEC02 FSJ BEO Petroga
  s Safety Meeting Scotty Pomeroy Ballroom 15223-1\nAllocated: 0.8h\nNote: [
@@ -134,7 +134,7 @@ BEGIN:VEVENT
 SUMMARY:V1 - Video Engineer - DEC07 - City of DC Live Streaming
 DTSTART;TZID=America/Dawson_Creek:20261207T080000
 DTEND;TZID=America/Dawson_Creek:20261207T140000
-DTSTAMP:20261219T194905Z
+DTSTAMP:20261219T225931Z
 UID:planning-slot-7014@soundintown.com
 DESCRIPTION:Role: V1 - Video Engineer\nEvent: DEC07 - City of DC Live Stre
  aming\nAllocated: 6.0h\n\nSound in Town - Dana Pedersen
@@ -143,7 +143,7 @@ BEGIN:VEVENT
 SUMMARY:V1 - Video Engineer - DEC10 PRRD - EADC/RBAC - DC
 DTSTART;TZID=America/Dawson_Creek:20261210T090000
 DTEND;TZID=America/Dawson_Creek:20261210T170000
-DTSTAMP:20261219T194905Z
+DTSTAMP:20261219T225931Z
 UID:planning-slot-2372@soundintown.com
 DESCRIPTION:Role: V1 - Video Engineer\nEvent: DEC10 PRRD - EADC/RBAC - DC
  \nAllocated: 8.0h\nNote: EVENT: DEC10 PRRD - EADC/RBAC - DC\nhttps://www.s
@@ -155,7 +155,7 @@ BEGIN:VEVENT
 SUMMARY:V1 - Video Engineer - DEC11 - PRRD Board Meeting - DC
 DTSTART;TZID=America/Dawson_Creek:20261211T090000
 DTEND;TZID=America/Dawson_Creek:20261211T170000
-DTSTAMP:20261219T194905Z
+DTSTAMP:20261219T225931Z
 UID:planning-slot-2375@soundintown.com
 DESCRIPTION:Role: V1 - Video Engineer\nEvent: DEC11 - PRRD Board Meeting -
   DC\nAllocated: 8.0h\nNote: EVENT: DEC11 - PRRD Board Meeting - DC\nMEETIN
@@ -167,7 +167,7 @@ BEGIN:VEVENT
 SUMMARY:AV1 - AV Tech (Senior Level) - DEC14 - City of DC Live Streaming
 DTSTART;TZID=America/Dawson_Creek:20261214T080000
 DTEND;TZID=America/Dawson_Creek:20261214T140000
-DTSTAMP:20261219T194905Z
+DTSTAMP:20261219T225931Z
 UID:planning-slot-6432@soundintown.com
 DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: DEC14 - City of DC 
  Live Streaming\nAllocated: 6.0h\nNote: PLANNED AGAINST A SAFE ASSUMPTION\,
@@ -181,7 +181,7 @@ BEGIN:VEVENT
 SUMMARY:V1 - Video Engineer - DEC22 PRRD Special Meeting
 DTSTART;TZID=America/Dawson_Creek:20261222T093000
 DTEND;TZID=America/Dawson_Creek:20261222T113000
-DTSTAMP:20261219T194905Z
+DTSTAMP:20261219T225931Z
 UID:planning-slot-7378@soundintown.com
 DESCRIPTION:Role: V1 - Video Engineer\nEvent: DEC22 PRRD Special Meeting\n
  Allocated: 2.0h\nNote: Starts @10AM. Very short meeting. "It should be sho
@@ -195,7 +195,7 @@ SUMMARY:BEO1 - BEO Tech (Check-in) - DEC30 FSJ BEO Company Christmas Party
   Sterling Pomeroy Ballroom 15203-1
 DTSTART;TZID=America/Dawson_Creek:20261230T171500
 DTEND;TZID=America/Dawson_Creek:20261230T180000
-DTSTAMP:20261219T194905Z
+DTSTAMP:20261219T225931Z
 UID:planning-slot-7366@soundintown.com
 DESCRIPTION:Role: BEO1 - BEO Tech (Check-in)\nEvent: DEC30 FSJ BEO Company
   Christmas Party Sterling Pomeroy Ballroom 15203-1\nAllocated: 0.8h\nNote:
@@ -208,7 +208,7 @@ BEGIN:VEVENT
 SUMMARY:V1 - Video Engineer
 DTSTART;TZID=America/Dawson_Creek:20270111T080000
 DTEND;TZID=America/Dawson_Creek:20270111T093000
-DTSTAMP:20261219T194905Z
+DTSTAMP:20261219T225931Z
 UID:planning-slot-7364@soundintown.com
 DESCRIPTION:Role: V1 - Video Engineer\nAllocated: 1.5h\nNote: Test O Canad
  a with DC Council at 930am\n\nSound in Town - Dana Pedersen

@@ -16,25 +16,9 @@ END:VTIMEZONE
 BEGIN:VEVENT
 SUMMARY:AV1 - AV Tech (Senior Level) - OCT21 GP BEO Kelt Exploration (CUST
  OM)
-DTSTART;TZID=America/Dawson_Creek:20261020T140000
-DTEND;TZID=America/Dawson_Creek:20261020T180000
-DTSTAMP:20261219T194907Z
-UID:planning-slot-6522@soundintown.com
-DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: OCT21 GP BEO Kelt E
- xploration (CUSTOM)\nAllocated: 4.0h\nNote: Access for setup on the 20th i
- s anytime after 3 PM. I’ve listed 3 PM–7 PM just to enter a shift\, no
- t because you should expect the setup to take that long. It should be abou
- t a 2-hour setup shift.\n\nPlease call or text David beforehand\, as he ma
- y want to meet you once setup is complete to hand over some files.\n\n\nSo
- und in Town - James Mannion
-LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AV1 - AV Tech (Senior Level) - OCT21 GP BEO Kelt Exploration (CUST
- OM)
 DTSTART;TZID=America/Dawson_Creek:20261021T060000
 DTEND;TZID=America/Dawson_Creek:20261021T150000
-DTSTAMP:20261219T194907Z
+DTSTAMP:20261219T225933Z
 UID:planning-slot-6548@soundintown.com
 DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: OCT21 GP BEO Kelt E
  xploration (CUSTOM)\nAllocated: 8.0h\nNote: Meet David/client at 7AM\, unl
@@ -47,7 +31,7 @@ SUMMARY:SET/STR1 - Setup & Strike Technician - OCT21 GP BEO Kelt Explorati
  on (CUSTOM)
 DTSTART;TZID=America/Dawson_Creek:20261021T153000
 DTEND;TZID=America/Dawson_Creek:20261021T180000
-DTSTAMP:20261219T194907Z
+DTSTAMP:20261219T225933Z
 UID:planning-slot-6554@soundintown.com
 DESCRIPTION:Role: SET/STR1 - Setup & Strike Technician\nEvent: OCT21 GP BE
  O Kelt Exploration (CUSTOM)\nNote: Strike/ends around 4PM.\n\nSound in Tow
