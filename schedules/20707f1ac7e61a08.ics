@@ -14,24 +14,11 @@ TZOFFSETTO:-0700
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:AV1 - AV Tech (Senior Level) - OCT21 GP BEO Kelt Exploration (CUST
- OM)
-DTSTART;TZID=America/Dawson_Creek:20261021T060000
-DTEND;TZID=America/Dawson_Creek:20261021T150000
-DTSTAMP:20261220T045451Z
-UID:planning-slot-6548@soundintown.com
-DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: OCT21 GP BEO Kelt E
- xploration (CUSTOM)\nAllocated: 8.0h\nNote: Meet David/client at 7AM\, unl
- ess previous arrangements were made the evening prior. \n\nSound in Town -
-  James Mannion
-LOCATION:Pomeroy Lodging LP o/a GP Pomeroy Hotel
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:SET/STR1 - Setup & Strike Technician - OCT21 GP BEO Kelt Explorati
  on (CUSTOM)
 DTSTART;TZID=America/Dawson_Creek:20261021T153000
 DTEND;TZID=America/Dawson_Creek:20261021T180000
-DTSTAMP:20261220T045451Z
+DTSTAMP:20261220T142957Z
 UID:planning-slot-6554@soundintown.com
 DESCRIPTION:Role: SET/STR1 - Setup & Strike Technician\nEvent: OCT21 GP BE
  O Kelt Exploration (CUSTOM)\nNote: Strike/ends around 4PM.\n\nSound in Tow
