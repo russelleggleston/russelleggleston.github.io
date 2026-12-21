@@ -17,7 +17,7 @@ BEGIN:VEVENT
 SUMMARY:BEO1 - BEO Tech (Check-in) - OCT19-25 GP BEOs 2026
 DTSTART;TZID=America/Dawson_Creek:20261024T070000
 DTEND;TZID=America/Dawson_Creek:20261024T080000
-DTSTAMP:20261220T233043Z
+DTSTAMP:20261221T053247Z
 UID:planning-slot-6604@soundintown.com
 DESCRIPTION:Role: BEO1 - BEO Tech (Check-in)\nEvent: OCT19-25 GP BEOs 2026
  \nAllocated: 1.0h\nNote: Check in at 7:45 AM please. Salon AB. Thank you!
@@ -29,7 +29,7 @@ SUMMARY:BEO1 - BEO Tech (Check-in) - DEC05 GP BEO All Peace Petroleum Chri
  stmas Party 2026 Poplar 707699
 DTSTART;TZID=America/Dawson_Creek:20261205T154500
 DTEND;TZID=America/Dawson_Creek:20261205T163000
-DTSTAMP:20261220T233043Z
+DTSTAMP:20261221T053247Z
 UID:planning-slot-7144@soundintown.com
 DESCRIPTION:Role: BEO1 - BEO Tech (Check-in)\nEvent: DEC05 GP BEO All Peac
  e Petroleum Christmas Party 2026 Poplar 707699\nAllocated: 0.8h\nNote: CHE
@@ -43,7 +43,7 @@ SUMMARY:BEO1 - BEO Tech (Check-in) - DEC05 GP BEO Hi - Tech Christmas Part
  y 2026 Salon Ballroom 707696
 DTSTART;TZID=America/Dawson_Creek:20261205T154500
 DTEND;TZID=America/Dawson_Creek:20261205T163000
-DTSTAMP:20261220T233043Z
+DTSTAMP:20261221T053247Z
 UID:planning-slot-7077@soundintown.com
 DESCRIPTION:Role: BEO1 - BEO Tech (Check-in)\nEvent: DEC05 GP BEO Hi - Tec
  h Christmas Party 2026 Salon Ballroom 707696\nAllocated: 0.8h\nNote: CHECK
@@ -57,7 +57,7 @@ SUMMARY:BEO1 - BEO Tech (Check-in) - DEC12 GP BEO BRANDT TRACTOR Grande Ba
  llroom 1 709545
 DTSTART;TZID=America/Dawson_Creek:20261212T161500
 DTEND;TZID=America/Dawson_Creek:20261212T170000
-DTSTAMP:20261220T233043Z
+DTSTAMP:20261221T053247Z
 UID:planning-slot-7241@soundintown.com
 DESCRIPTION:Role: BEO1 - BEO Tech (Check-in)\nEvent: DEC12 GP BEO BRANDT T
  RACTOR Grande Ballroom 1 709545\nAllocated: 0.8h\nNote: Check in on BRANDT
@@ -71,7 +71,7 @@ SUMMARY:BEO1 - BEO Tech (Check-in) - DEC12 GP BEO Ken Sargent Christmas 20
  26 Salon Ballroom 387316
 DTSTART;TZID=America/Dawson_Creek:20261212T163000
 DTEND;TZID=America/Dawson_Creek:20261212T171500
-DTSTAMP:20261220T233043Z
+DTSTAMP:20261221T053247Z
 UID:planning-slot-7244@soundintown.com
 DESCRIPTION:Role: BEO1 - BEO Tech (Check-in)\nEvent: DEC12 GP BEO Ken Sarg
  ent Christmas 2026 Salon Ballroom 387316\nAllocated: 0.8h\nNote: [Check In
