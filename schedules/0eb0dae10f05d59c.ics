@@ -26,7 +26,7 @@ SUMMARY:AV1 - AV Tech (Senior Level) - NOV07 - FSJ Hospital Foundation Gal
  a 2026
 DTSTART;TZID=America/Edmonton:20261107T090000
 DTEND;TZID=America/Edmonton:20261109T003000
-DTSTAMP:20261224T001803Z
+DTSTAMP:20261224T112643Z
 UID:planning-slot-6608@soundintown.com
 DESCRIPTION:Role: AV1 - AV Tech (Senior Level)\nEvent: NOV07 - FSJ Hospita
  l Foundation Gala 2026\nNote: Photos\n\nSound in Town - Derek Wilder
@@ -37,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:SET/STR1 - Setup & Strike Technician - FEB12-14 Crystal Cup 2027
 DTSTART;TZID=America/Edmonton:20270211T090000
 DTEND;TZID=America/Edmonton:20270211T180000
-DTSTAMP:20261224T001803Z
+DTSTAMP:20261224T112643Z
 UID:planning-slot-6871@soundintown.com
 DESCRIPTION:Role: SET/STR1 - Setup & Strike Technician\nEvent: FEB12-14 Cr
  ystal Cup 2027\n\nSound in Town - Derek Wilder
